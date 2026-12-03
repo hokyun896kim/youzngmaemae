@@ -7,26 +7,26 @@ CREATE TABLE case_facts (
     pos52_basis  TEXT,      -- 계산에 쓴 날짜·고저
     updated_at   TEXT NOT NULL
 );
-INSERT INTO "case_facts" VALUES(10,-211940777,'2026 반기(3개월, CFS)',2.05282112845138059e-01,'2026-09-17 종가 2,270 / 52주 저 1,415 고 5,580','2026-12-03T03:28:30+09:00');
-INSERT INTO "case_facts" VALUES(14,7403212797,'2025 연간(OFS)',3.27300150829562597e-01,'2026-09-18 종가 5,390 / 52주 저 4,305 고 7,620','2026-12-03T03:28:31+09:00');
-INSERT INTO "case_facts" VALUES(37,-4420317357,'2026 반기(3개월, OFS)',1.18259224219489117e-01,'2026-09-22 종가 1,632 / 52주 저 882 고 7,224','2026-12-03T03:28:32+09:00');
-INSERT INTO "case_facts" VALUES(44,-2839891889,'2026 반기(3개월, CFS)',5.31349932384058587e-01,'2026-04-02 종가 48,496 / 52주 저 15,098 고 77,953','2026-12-03T03:28:33+09:00');
-INSERT INTO "case_facts" VALUES(48,-584153692,'2026 반기(3개월, OFS)',2.75463610101574885e-01,'2026-04-06 종가 7,490 / 52주 저 4,534 고 15,265','2026-12-03T03:28:34+09:00');
+INSERT INTO "case_facts" VALUES(10,-211940777,'2026 반기(3개월, CFS)',2.05282112845138059e-01,'2026-09-17 종가 2,270 / 52주 저 1,415 고 5,580','2026-12-03T20:59:39+09:00');
+INSERT INTO "case_facts" VALUES(14,7403212797,'2025 연간(OFS)',3.27300150829562597e-01,'2026-09-18 종가 5,390 / 52주 저 4,305 고 7,620','2026-12-03T20:59:40+09:00');
+INSERT INTO "case_facts" VALUES(37,-4420317357,'2026 반기(3개월, OFS)',1.18259224219489117e-01,'2026-09-22 종가 1,632 / 52주 저 882 고 7,224','2026-12-03T20:59:40+09:00');
+INSERT INTO "case_facts" VALUES(44,-2839891889,'2026 반기(3개월, CFS)',5.31349932384058587e-01,'2026-04-02 종가 48,496 / 52주 저 15,098 고 77,953','2026-12-03T20:59:41+09:00');
+INSERT INTO "case_facts" VALUES(48,-584153692,'2026 반기(3개월, OFS)',2.75463610101574885e-01,'2026-04-06 종가 7,490 / 52주 저 4,534 고 15,265','2026-12-03T20:59:42+09:00');
 INSERT INTO "case_facts" VALUES(56,-3351533720,'2026 반기(3개월, CFS)',6.35074145712443555e-02,'2026-04-14 종가 7,670 / 52주 저 7,079 고 16,385','2026-09-30T07:15:00+09:00');
-INSERT INTO "case_facts" VALUES(58,-2197787305,'2026 반기(3개월, CFS)',4.84977466199298934e-01,'2026-04-21 종가 2,749 / 52주 저 812 고 4,806','2026-12-03T03:28:35+09:00');
-INSERT INTO "case_facts" VALUES(60,-1858687392,'2026 반기(3개월, OFS)',5.38815091671296486e-01,'2026-04-29 종가 11,753 / 52주 저 1,085 고 20,884','2026-12-03T03:28:36+09:00');
-INSERT INTO "case_facts" VALUES(61,-5111010615,'2026 반기(3개월, CFS)',4.02009639735315726e-01,'2026-05-07 종가 6,174 / 52주 저 1,253 고 13,494','2026-12-03T03:28:37+09:00');
-INSERT INTO "case_facts" VALUES(62,-30961995,'2026 반기(3개월, CFS)',3.67167501391207573e-01,'2026-05-12 종가 14,817 / 52주 저 11,518 고 20,503','2026-12-03T03:28:38+09:00');
-INSERT INTO "case_facts" VALUES(63,-6891483126,'2026 반기(3개월, CFS)',8.56086286594761158e-01,'2026-05-14 종가 123,470 / 52주 저 26,240 고 139,815','2026-12-03T03:28:39+09:00');
-INSERT INTO "case_facts" VALUES(65,686823427,'2026 반기(3개월, CFS)',2.74004683840749441e-01,'2026-06-17 종가 2,157 / 52주 저 1,689 고 3,397','2026-12-03T03:28:40+09:00');
-INSERT INTO "case_facts" VALUES(66,18011340475,'2026 반기(3개월, CFS)',3.80143385008446688e-01,'2026-06-29 종가 152,068 / 52주 저 88,386 고 255,907','2026-12-03T03:28:40+09:00');
-INSERT INTO "case_facts" VALUES(68,-42817140616,'2026 반기(3개월, CFS)',3.9986151981997578e-02,'2026-07-27 종가 3,850 / 52주 저 3,619 고 9,396','2026-12-03T03:28:41+09:00');
-INSERT INTO "case_facts" VALUES(69,1543828572,'2026 반기(3개월, CFS)',1.91413942497046074e-01,'2026-08-14 종가 4,285 / 52주 저 1,855 고 14,550','2026-12-03T03:28:42+09:00');
-INSERT INTO "case_facts" VALUES(70,586443842141,'2026 반기(3개월, CFS)',4.82212871951000932e-01,'2026-08-27 종가 1,581,729 / 52주 저 1,218,547 고 1,971,704','2026-12-03T03:28:43+09:00');
-INSERT INTO "case_facts" VALUES(71,-4208921611,'2026 반기(3개월, CFS)',8.22757111597374191e-02,'2026-08-27 종가 7,380 / 52주 저 5,500 고 28,350','2026-12-03T03:28:44+09:00');
-INSERT INTO "case_facts" VALUES(72,-12844947441,'2026 반기(3개월, CFS)',1.7916359800155257e-01,'2026-09-03 종가 18,736 / 52주 저 9,735 고 59,974','2026-12-03T03:28:45+09:00');
-INSERT INTO "case_facts" VALUES(126,6560670112,'2026 반기(3개월, CFS)',3.68871595330739321e-01,'2026-10-22 종가 11,790 / 52주 저 7,050 고 19,900','2026-12-03T03:28:45+09:00');
-INSERT INTO "case_facts" VALUES(193,-39345914962,'2026 3분기(3개월, CFS)',1.91846522781774567e-02,'2026-11-26 종가 5,460 / 52주 저 5,300 고 13,640','2026-12-03T03:28:46+09:00');
+INSERT INTO "case_facts" VALUES(58,-2197787305,'2026 반기(3개월, CFS)',4.84977466199298934e-01,'2026-04-21 종가 2,749 / 52주 저 812 고 4,806','2026-12-03T20:59:42+09:00');
+INSERT INTO "case_facts" VALUES(60,-1858687392,'2026 반기(3개월, OFS)',5.38815091671296486e-01,'2026-04-29 종가 11,753 / 52주 저 1,085 고 20,884','2026-12-03T20:59:43+09:00');
+INSERT INTO "case_facts" VALUES(61,-5111010615,'2026 반기(3개월, CFS)',4.02009639735315726e-01,'2026-05-07 종가 6,174 / 52주 저 1,253 고 13,494','2026-12-03T20:59:44+09:00');
+INSERT INTO "case_facts" VALUES(62,-30961995,'2026 반기(3개월, CFS)',3.67167501391207573e-01,'2026-05-12 종가 14,817 / 52주 저 11,518 고 20,503','2026-12-03T20:59:45+09:00');
+INSERT INTO "case_facts" VALUES(63,-6891483126,'2026 반기(3개월, CFS)',8.56086286594761158e-01,'2026-05-14 종가 123,470 / 52주 저 26,240 고 139,815','2026-12-03T20:59:46+09:00');
+INSERT INTO "case_facts" VALUES(65,686823427,'2026 반기(3개월, CFS)',2.74004683840749441e-01,'2026-06-17 종가 2,157 / 52주 저 1,689 고 3,397','2026-12-03T20:59:47+09:00');
+INSERT INTO "case_facts" VALUES(66,18011340475,'2026 반기(3개월, CFS)',3.80143385008446688e-01,'2026-06-29 종가 152,068 / 52주 저 88,386 고 255,907','2026-12-03T20:59:47+09:00');
+INSERT INTO "case_facts" VALUES(68,-42817140616,'2026 반기(3개월, CFS)',3.9986151981997578e-02,'2026-07-27 종가 3,850 / 52주 저 3,619 고 9,396','2026-12-03T20:59:48+09:00');
+INSERT INTO "case_facts" VALUES(69,1543828572,'2026 반기(3개월, CFS)',1.91413942497046074e-01,'2026-08-14 종가 4,285 / 52주 저 1,855 고 14,550','2026-12-03T20:59:49+09:00');
+INSERT INTO "case_facts" VALUES(70,586443842141,'2026 반기(3개월, CFS)',4.82212871951000932e-01,'2026-08-27 종가 1,581,729 / 52주 저 1,218,547 고 1,971,704','2026-12-03T20:59:50+09:00');
+INSERT INTO "case_facts" VALUES(71,-4208921611,'2026 반기(3개월, CFS)',8.22757111597374191e-02,'2026-08-27 종가 7,380 / 52주 저 5,500 고 28,350','2026-12-03T20:59:50+09:00');
+INSERT INTO "case_facts" VALUES(72,-12844947441,'2026 반기(3개월, CFS)',1.7916359800155257e-01,'2026-09-03 종가 18,736 / 52주 저 9,735 고 59,974','2026-12-03T20:59:51+09:00');
+INSERT INTO "case_facts" VALUES(126,6560670112,'2026 반기(3개월, CFS)',3.68871595330739321e-01,'2026-10-22 종가 11,790 / 52주 저 7,050 고 19,900','2026-12-03T20:59:52+09:00');
+INSERT INTO "case_facts" VALUES(193,-39345914962,'2026 3분기(3개월, CFS)',1.91846522781774567e-02,'2026-11-26 종가 5,460 / 52주 저 5,300 고 13,640','2026-12-03T20:59:53+09:00');
 CREATE TABLE cases (
     case_id        INTEGER PRIMARY KEY AUTOINCREMENT,
     corp_code      TEXT NOT NULL,
@@ -180,6 +180,9 @@ INSERT INTO "cases" VALUES(198,'01588189','씨메스로보틱스','475400','K','
 INSERT INTO "cases" VALUES(199,'00350020','파인디앤씨','049120','K','20261202000067','20261202','제3자배정증자',0,'open','2026-12-02T16:12:14+09:00');
 INSERT INTO "cases" VALUES(200,'01437432','디티앤씨알오','383930','K','20261202000078','20261202','일반공모증자',0,'open','2026-12-02T16:12:15+09:00');
 INSERT INTO "cases" VALUES(201,'00530413','더코디','224060','K','20261202000407','20261202','제3자배정증자',0,'open','2026-12-03T03:27:57+09:00');
+INSERT INTO "cases" VALUES(202,'00101044','에이프로젠바이오로직스','003060','Y','20261203000419','20261203','일반공모증자',0,'open','2026-12-03T20:58:59+09:00');
+INSERT INTO "cases" VALUES(203,'01042650','큐리언트','115180','K','20261203000464','20261203','제3자배정증자',0,'open','2026-12-03T20:59:00+09:00');
+INSERT INTO "cases" VALUES(204,'01217865','프롬바이오','377220','K','20261203000473','20261203','일반공모증자',0,'open','2026-12-03T20:59:01+09:00');
 CREATE TABLE disclosures (
     rcept_no    TEXT PRIMARY KEY,
     case_id     INTEGER REFERENCES cases(case_id),
@@ -703,6 +706,13 @@ INSERT INTO "disclosures" VALUES('20261201000424',198,'piic','주요사항보고
 INSERT INTO "disclosures" VALUES('20261202000067',199,'piic','주요사항보고서(유상증자결정)','20261202',0,'{"rcept_no": "20261202000067", "corp_cls": "K", "corp_code": "00350020", "corp_name": "파인디앤씨", "nstk_ostk_cnt": "2,000,000", "nstk_estk_cnt": "-", "fv_ps": "2,500", "bfic_tisstk_ostk": "12,688,620", "bfic_tisstk_estk": "-", "fdpp_fclt": "5,000,000,000", "fdpp_bsninh": "-", "fdpp_op": "-", "fdpp_dtrp": "-", "fdpp_ocsa": "-", "fdpp_etc": "-", "ic_mthn": "제3자배정증자", "ssl_at": "N", "ssl_bgd": "-", "ssl_edd": "-"}');
 INSERT INTO "disclosures" VALUES('20261202000078',200,'piic','주요사항보고서(유상증자결정)','20261202',0,'{"rcept_no": "20261202000078", "corp_cls": "K", "corp_code": "01437432", "corp_name": "디티앤씨알오", "nstk_ostk_cnt": "2,102,312", "nstk_estk_cnt": "-", "fv_ps": "500", "bfic_tisstk_ostk": "12,784,128", "bfic_tisstk_estk": "-", "fdpp_fclt": "-", "fdpp_bsninh": "-", "fdpp_op": "2,999,999,224", "fdpp_dtrp": "-", "fdpp_ocsa": "-", "fdpp_etc": "-", "ic_mthn": "일반공모증자", "ssl_at": "N", "ssl_bgd": "-", "ssl_edd": "-"}');
 INSERT INTO "disclosures" VALUES('20261202000407',201,'piic','주요사항보고서(유상증자결정)','20261202',0,'{"rcept_no": "20261202000407", "corp_cls": "K", "corp_code": "00530413", "corp_name": "더코디", "nstk_ostk_cnt": "2,148,997", "nstk_estk_cnt": "-", "fv_ps": "500", "bfic_tisstk_ostk": "5,160,722", "bfic_tisstk_estk": "-", "fdpp_fclt": "-", "fdpp_bsninh": "-", "fdpp_op": "2,999,999,812", "fdpp_dtrp": "-", "fdpp_ocsa": "-", "fdpp_etc": "-", "ic_mthn": "제3자배정증자", "ssl_at": "N", "ssl_bgd": "-", "ssl_edd": "-"}');
+INSERT INTO "disclosures" VALUES('20261203000176',167,'piic','[기재정정]주요사항보고서(유상증자결정)','20261203',1,'{"rcept_no": "20261203000176", "corp_cls": "K", "corp_code": "00288343", "corp_name": "삼영이엔씨", "nstk_ostk_cnt": "12,707,565", "nstk_estk_cnt": "-", "fv_ps": "500", "bfic_tisstk_ostk": "13,577,494", "bfic_tisstk_estk": "-", "fdpp_fclt": "-", "fdpp_bsninh": "-", "fdpp_op": "-", "fdpp_dtrp": "6,353,782,500", "fdpp_ocsa": "-", "fdpp_etc": "-", "ic_mthn": "제3자배정증자", "ssl_at": "N", "ssl_bgd": "-", "ssl_edd": "-"}');
+INSERT INTO "disclosures" VALUES('20261203000193',167,'piic','[기재정정]주요사항보고서(유상증자결정)','20261203',1,'{"rcept_no": "20261203000193", "corp_cls": "K", "corp_code": "00288343", "corp_name": "삼영이엔씨", "nstk_ostk_cnt": "20,000,000", "nstk_estk_cnt": "-", "fv_ps": "500", "bfic_tisstk_ostk": "6,569,366", "bfic_tisstk_estk": "-", "fdpp_fclt": "-", "fdpp_bsninh": "-", "fdpp_op": "-", "fdpp_dtrp": "-", "fdpp_ocsa": "-", "fdpp_etc": "10,000,000,000", "ic_mthn": "제3자배정증자", "ssl_at": "N", "ssl_bgd": "-", "ssl_edd": "-"}');
+INSERT INTO "disclosures" VALUES('20261203000319',200,'piic','[기재정정]주요사항보고서(유상증자결정)','20261203',1,'{"rcept_no": "20261203000319", "corp_cls": "K", "corp_code": "01437432", "corp_name": "디티앤씨알오", "nstk_ostk_cnt": "2,415,458", "nstk_estk_cnt": "-", "fv_ps": "500", "bfic_tisstk_ostk": "12,784,128", "bfic_tisstk_estk": "-", "fdpp_fclt": "-", "fdpp_bsninh": "-", "fdpp_op": "2,999,998,836", "fdpp_dtrp": "-", "fdpp_ocsa": "-", "fdpp_etc": "-", "ic_mthn": "일반공모증자", "ssl_at": "N", "ssl_bgd": "-", "ssl_edd": "-"}');
+INSERT INTO "disclosures" VALUES('20261203000373',186,'piic','[기재정정]주요사항보고서(유상증자결정)','20261203',1,'{"rcept_no": "20261203000373", "corp_cls": "K", "corp_code": "01492688", "corp_name": "드림인사이트", "nstk_ostk_cnt": "2,180,230", "nstk_estk_cnt": "-", "fv_ps": "100", "bfic_tisstk_ostk": "16,800,574", "bfic_tisstk_estk": "-", "fdpp_fclt": "-", "fdpp_bsninh": "-", "fdpp_op": "2,999,996,480", "fdpp_dtrp": "-", "fdpp_ocsa": "-", "fdpp_etc": "-", "ic_mthn": "제3자배정증자", "ssl_at": "N", "ssl_bgd": "-", "ssl_edd": "-"}');
+INSERT INTO "disclosures" VALUES('20261203000419',202,'piic','주요사항보고서(유상증자결정)','20261203',0,'{"rcept_no": "20261203000419", "corp_cls": "Y", "corp_code": "00101044", "corp_name": "에이프로젠바이오로직스", "nstk_ostk_cnt": "1,000,000", "nstk_estk_cnt": "-", "fv_ps": "500", "bfic_tisstk_ostk": "30,079,501", "bfic_tisstk_estk": "-", "fdpp_fclt": "-", "fdpp_bsninh": "-", "fdpp_op": "1,000,000,000", "fdpp_dtrp": "-", "fdpp_ocsa": "-", "fdpp_etc": "-", "ic_mthn": "일반공모증자", "ssl_at": "N", "ssl_bgd": "-", "ssl_edd": "-"}');
+INSERT INTO "disclosures" VALUES('20261203000464',203,'piic','주요사항보고서(유상증자결정)','20261203',0,'{"rcept_no": "20261203000464", "corp_cls": "K", "corp_code": "01042650", "corp_name": "큐리언트", "nstk_ostk_cnt": "234,381", "nstk_estk_cnt": "52,460", "fv_ps": "500", "bfic_tisstk_ostk": "37,534,151", "bfic_tisstk_estk": "483,654", "fdpp_fclt": "-", "fdpp_bsninh": "-", "fdpp_op": "4,499,951,533", "fdpp_dtrp": "-", "fdpp_ocsa": "-", "fdpp_etc": "-", "ic_mthn": "제3자배정증자", "ssl_at": "N", "ssl_bgd": "-", "ssl_edd": "-"}');
+INSERT INTO "disclosures" VALUES('20261203000473',204,'piic','주요사항보고서(유상증자결정)','20261203',0,'{"rcept_no": "20261203000473", "corp_cls": "K", "corp_code": "01217865", "corp_name": "프롬바이오", "nstk_ostk_cnt": "2,831,000", "nstk_estk_cnt": "-", "fv_ps": "500", "bfic_tisstk_ostk": "5,662,000", "bfic_tisstk_estk": "-", "fdpp_fclt": "-", "fdpp_bsninh": "-", "fdpp_op": "2,624,337,000", "fdpp_dtrp": "-", "fdpp_ocsa": "-", "fdpp_etc": "-", "ic_mthn": "일반공모증자", "ssl_at": "N", "ssl_bgd": "-", "ssl_edd": "-"}');
 CREATE TABLE excluded_disclosures (
     rcept_no   TEXT PRIMARY KEY,
     corp_code  TEXT,
@@ -1719,6 +1729,7 @@ INSERT INTO "index_daily" VALUES('2025-04-10','KOSPI',2395.13,2445.06,2391.39,24
 INSERT INTO "index_daily" VALUES('2025-04-11','KOSPI',2400.74,2433.18,2394.25,2432.72);
 INSERT INTO "index_daily" VALUES('2025-04-11','KOSDAQ',673.09,695.59,672.74,695.59);
 INSERT INTO "index_daily" VALUES('2025-04-14','KOSPI',2454.28,2465.56,2449.48,2455.89);
+INSERT INTO "index_daily" VALUES('2025-04-14','KOSDAQ',699.99,709.05,699.21,708.98);
 INSERT INTO "index_daily" VALUES('2025-04-15','KOSPI',2464.51,2482.56,2461.23,2477.41);
 INSERT INTO "index_daily" VALUES('2025-04-16','KOSPI',2472.78,2475.83,2442.72,2447.43);
 INSERT INTO "index_daily" VALUES('2025-04-17','KOSPI',2451.7,2473.24,2447.4,2470.41);
@@ -2118,7 +2129,7 @@ INSERT INTO "index_daily" VALUES('2026-11-27','KOSPI',4728.8,4922.94,4682.43,491
 INSERT INTO "index_daily" VALUES('2026-11-30','KOSPI',5012.87,5221.17,5012.87,5221.17);
 INSERT INTO "index_daily" VALUES('2026-12-01','KOSPI',5275.4,5393.06,5220.55,5284.58);
 INSERT INTO "index_daily" VALUES('2026-12-02','KOSPI',5383.17,5461.1,5307.91,5348.86);
-INSERT INTO "index_daily" VALUES('2025-04-14','KOSDAQ',699.99,709.05,699.21,708.98);
+INSERT INTO "index_daily" VALUES('2026-12-03','KOSPI',5355.54,5548.02,5351.82,5518.27);
 INSERT INTO "index_daily" VALUES('2025-04-15','KOSDAQ',709.51,712.69,704.61,711.92);
 INSERT INTO "index_daily" VALUES('2025-04-16','KOSDAQ',710.38,711.38,698.58,699.11);
 INSERT INTO "index_daily" VALUES('2025-04-17','KOSDAQ',700.11,711.91,700.11,711.75);
@@ -2518,6 +2529,7 @@ INSERT INTO "index_daily" VALUES('2026-11-27','KOSDAQ',664.52,710.9,664.52,708.9
 INSERT INTO "index_daily" VALUES('2026-11-30','KOSDAQ',721.9,736.55,716.02,736.55);
 INSERT INTO "index_daily" VALUES('2026-12-01','KOSDAQ',736.12,747.55,730.91,731.72);
 INSERT INTO "index_daily" VALUES('2026-12-02','KOSDAQ',740.56,749.84,729.75,732.2);
+INSERT INTO "index_daily" VALUES('2026-12-03','KOSDAQ',735.07,756.19,734.28,756.13);
 CREATE TABLE notifications (
     seq      INTEGER PRIMARY KEY AUTOINCREMENT,
     topic    TEXT NOT NULL,
@@ -3378,6 +3390,13 @@ INSERT INTO "schedule_versions" VALUES('20261201000424',198,'2026-12-01T21:08:33
 INSERT INTO "schedule_versions" VALUES('20261202000067',199,'2026-12-02T16:12:17+09:00',NULL,NULL,NULL,NULL,NULL,NULL,NULL,'2026-12-10','2026-12-28',2500,NULL,'{"evidence": {"payment_date": "9.납입일", "listing_date": "12.신주의상장예정일", "issue_price": "6.신주발행가액보통주식(원)"}, "parser": 14, "issue_label_kind": null, "seen": ["listing_date", "payment_date", "subs_start"], "tbd": [], "facts": {"major_holder": null, "underwriting": null, "discount": null}, "file": "20261202000067.xml"}','["record_date 못 찾음", "subs_start 못 찾음", "rights_start 못 찾음", "미검증 파서: 실제 공시 원문으로 정확도 확인 전"]');
 INSERT INTO "schedule_versions" VALUES('20261202000078',200,'2026-12-02T16:12:18+09:00',NULL,NULL,NULL,NULL,NULL,'2026-12-07','2026-12-08','2026-12-10','2026-12-24',1427,NULL,'{"evidence": {"subs_start": "9.청약예정일일반공모시작일", "subs_end": "9.청약예정일일반공모종료일", "payment_date": "10.납입일", "listing_date": "13.신주의상장예정일", "issue_price": "6.신주발행가액보통주식(원)"}, "parser": 14, "issue_label_kind": null, "seen": ["listing_date", "payment_date", "subs_start"], "tbd": [], "facts": {"major_holder": null, "underwriting": null, "discount": 0.25}, "file": "20261202000078.xml"}','["record_date 못 찾음", "rights_start 못 찾음", "미검증 파서: 실제 공시 원문으로 정확도 확인 전"]');
 INSERT INTO "schedule_versions" VALUES('20261202000407',201,'2026-12-03T03:27:59+09:00',NULL,NULL,NULL,NULL,NULL,NULL,NULL,'2026-12-23','2027-01-15',1396,NULL,'{"evidence": {"payment_date": "9.납입일", "listing_date": "12.신주의상장예정일", "issue_price": "6.신주발행가액보통주식(원)"}, "parser": 14, "issue_label_kind": null, "seen": ["listing_date", "payment_date", "subs_start"], "tbd": [], "facts": {"major_holder": null, "underwriting": null, "discount": 0.1}, "file": "20261202000407.xml"}','["record_date 못 찾음", "subs_start 못 찾음", "rights_start 못 찾음", "미검증 파서: 실제 공시 원문으로 정확도 확인 전"]');
+INSERT INTO "schedule_versions" VALUES('20261203000176',167,'2026-12-03T20:59:02+09:00',NULL,NULL,NULL,NULL,NULL,NULL,NULL,'2026-10-16','2026-12-23',500,NULL,'{"evidence": {"payment_date": "9.납입일", "listing_date": "12.신주의상장예정일", "issue_price": "6.신주발행가액보통주식(원)"}, "parser": 14, "issue_label_kind": null, "seen": ["listing_date", "payment_date", "subs_start"], "tbd": [], "corrections": {"rows": 1, "filled": []}, "facts": {"major_holder": null, "underwriting": null, "discount": null}, "file": "20261203000176.xml"}','["record_date 못 찾음", "subs_start 못 찾음", "rights_start 못 찾음", "미검증 파서: 실제 공시 원문으로 정확도 확인 전"]');
+INSERT INTO "schedule_versions" VALUES('20261203000193',167,'2026-12-03T20:59:03+09:00',NULL,NULL,NULL,NULL,NULL,NULL,NULL,'2026-11-16','2026-12-23',500,NULL,'{"evidence": {"payment_date": "9.납입일", "listing_date": "12.신주의상장예정일", "issue_price": "6.신주발행가액보통주식(원)"}, "parser": 14, "issue_label_kind": null, "seen": ["listing_date", "payment_date", "subs_start"], "tbd": [], "corrections": {"rows": 1, "filled": []}, "facts": {"major_holder": null, "underwriting": null, "discount": null}, "file": "20261203000193.xml"}','["record_date 못 찾음", "subs_start 못 찾음", "rights_start 못 찾음", "미검증 파서: 실제 공시 원문으로 정확도 확인 전"]');
+INSERT INTO "schedule_versions" VALUES('20261203000319',200,'2026-12-03T20:59:04+09:00',NULL,NULL,NULL,NULL,NULL,'2026-12-07','2026-12-08','2026-12-10','2026-12-24',1242,NULL,'{"evidence": {"subs_start": "9.청약예정일일반공모시작일", "subs_end": "9.청약예정일일반공모종료일", "payment_date": "10.납입일", "listing_date": "13.신주의상장예정일", "issue_price": "6.신주발행가액보통주식(원)"}, "parser": 14, "issue_label_kind": null, "seen": ["listing_date", "payment_date", "subs_start"], "tbd": [], "facts": {"major_holder": null, "underwriting": null, "discount": 0.25}, "file": "20261203000319.xml"}','["record_date 못 찾음", "rights_start 못 찾음", "미검증 파서: 실제 공시 원문으로 정확도 확인 전"]');
+INSERT INTO "schedule_versions" VALUES('20261203000373',186,'2026-12-03T20:59:06+09:00',NULL,NULL,NULL,NULL,NULL,'2026-11-30','2026-11-30','2026-12-16','2027-01-13',1376,NULL,'{"evidence": {"payment_date": "9.납입일", "listing_date": "12.신주의상장예정일", "subs_start": "청약일전제5거래일", "issue_price": "6.신주발행가액보통주식(원)"}, "parser": 14, "issue_label_kind": null, "seen": ["listing_date", "payment_date", "subs_start"], "tbd": [], "corrections": {"rows": 23, "filled": []}, "facts": {"major_holder": null, "underwriting": null, "discount": 0.1}, "file": "20261203000373.xml"}','["record_date 못 찾음", "rights_start 못 찾음", "미검증 파서: 실제 공시 원문으로 정확도 확인 전"]');
+INSERT INTO "schedule_versions" VALUES('20261203000419',202,'2026-12-03T20:59:06+09:00',NULL,NULL,NULL,NULL,NULL,'2026-12-07','2026-12-08','2026-12-11','2026-12-24',1000,NULL,'{"evidence": {"subs_start": "9.청약예정일일반공모시작일", "subs_end": "9.청약예정일일반공모종료일", "payment_date": "10.납입일", "listing_date": "13.신주의상장예정일", "issue_price": "6.신주발행가액보통주식(원)"}, "parser": 14, "issue_label_kind": null, "seen": ["listing_date", "payment_date", "subs_start"], "tbd": [], "facts": {"major_holder": null, "underwriting": null, "discount": null}, "file": "20261203000419.xml"}','["record_date 못 찾음", "rights_start 못 찾음", "미검증 파서: 실제 공시 원문으로 정확도 확인 전"]');
+INSERT INTO "schedule_versions" VALUES('20261203000464',203,'2026-12-03T20:59:08+09:00',NULL,NULL,NULL,NULL,NULL,NULL,NULL,'2026-12-11','2027-01-08',14933,NULL,'{"evidence": {"payment_date": "9.납입일", "listing_date": "12.신주의상장예정일", "issue_price": "6.신주발행가액보통주식(원)"}, "parser": 14, "issue_label_kind": null, "seen": ["listing_date", "payment_date", "price_fix_date", "subs_start"], "tbd": [], "facts": {"major_holder": null, "underwriting": null, "discount": 0.1}, "file": "20261203000464.xml"}','["record_date 못 찾음", "subs_start 못 찾음", "rights_start 못 찾음", "미검증 파서: 실제 공시 원문으로 정확도 확인 전"]');
+INSERT INTO "schedule_versions" VALUES('20261203000473',204,'2026-12-03T20:59:09+09:00',NULL,NULL,NULL,NULL,NULL,'2026-12-14','2026-12-15','2026-12-17','2027-01-04',927,NULL,'{"evidence": {"subs_start": "9.청약예정일일반공모시작일", "subs_end": "9.청약예정일일반공모종료일", "payment_date": "10.납입일", "listing_date": "13.신주의상장예정일", "issue_price": "6.신주발행가액보통주식(원)"}, "parser": 14, "issue_label_kind": null, "seen": ["listing_date", "payment_date", "subs_start"], "tbd": [], "facts": {"major_holder": null, "underwriting": "실권주미발행", "discount": 0.3}, "file": "20261203000473.xml"}','["record_date 못 찾음", "rights_start 못 찾음", "미검증 파서: 실제 공시 원문으로 정확도 확인 전"]');
 CREATE TABLE stock_daily (
     bas_dd  TEXT NOT NULL,
     code    TEXT NOT NULL,
@@ -6106,25 +6125,44 @@ INSERT INTO "stock_daily" VALUES('2026-12-01','338220','뷰노',7370,7570,7630,7
 INSERT INTO "stock_daily" VALUES('2026-12-01','115180','큐리언트',18000,16880,19550,16760,646299,675614718000,37534151,18120.0,19550.0,16760.0,11879788720);
 INSERT INTO "stock_daily" VALUES('2026-12-01','114810','한솔아이원스',8850,8930,9090,8600,228241,249067089900,28143174,8960.0,9090.0,8600.0,2022432040);
 INSERT INTO "stock_daily" VALUES('2026-12-01','000490','대동',4705,5070,5100,4695,1107135,135630399825,28826865,4780.0,5100.0,4645.0,5376449537);
-INSERT INTO "stock_daily" VALUES('2026-12-02','053950',NULL,1536,1590,1590,1466,38102,NULL,NULL,1538.0,1590.0,1466.0,NULL);
-INSERT INTO "stock_daily" VALUES('2026-12-02','448730',NULL,4215,4310,4310,4175,90568,NULL,NULL,4210.0,4310.0,4175.0,NULL);
-INSERT INTO "stock_daily" VALUES('2026-12-02','009730',NULL,1755,1900,2005,1680,223806,NULL,NULL,1755.0,2005.0,1680.0,NULL);
+INSERT INTO "stock_daily" VALUES('2026-12-02','053950','경남제약',1536,1590,1590,1466,38175,30135780864,19619649,1538.0,1590.0,1466.0,58268517);
+INSERT INTO "stock_daily" VALUES('2026-12-02','448730','삼성FN리츠',4215,4310,4310,4175,92210,463860750000,110050000,4210.0,4310.0,4175.0,386269967);
+INSERT INTO "stock_daily" VALUES('2026-12-02','009730','이렘',1755,1900,2005,1680,223806,13997007765,7975503,1755.0,2005.0,1680.0,409304114);
 INSERT INTO "stock_daily" VALUES('2026-12-02','466100',NULL,24950,26200,26600,24750,634178,NULL,NULL,24350.0,26600.0,24300.0,NULL);
-INSERT INTO "stock_daily" VALUES('2026-12-02','078590',NULL,3610,3945,3945,3590,435960,NULL,NULL,3610.0,3945.0,3590.0,NULL);
+INSERT INTO "stock_daily" VALUES('2026-12-02','078590','휴림에이텍',3610,3945,3945,3590,435960,36057874910,9988331,3610.0,3945.0,3590.0,1617808189);
 INSERT INTO "stock_daily" VALUES('2026-12-02','321370',NULL,1337,1360,1391,1313,1443318,NULL,NULL,1310.0,1391.0,1300.0,NULL);
 INSERT INTO "stock_daily" VALUES('2026-12-02','187660',NULL,6590,6840,7020,6510,620059,NULL,NULL,6690.0,7020.0,6510.0,NULL);
 INSERT INTO "stock_daily" VALUES('2026-12-02','012200',NULL,3255,2920,3615,2875,17010210,NULL,NULL,3215.0,3615.0,2875.0,NULL);
 INSERT INTO "stock_daily" VALUES('2026-12-02','047920',NULL,7050,7220,7250,7030,161128,NULL,NULL,7060.0,7250.0,7030.0,NULL);
 INSERT INTO "stock_daily" VALUES('2026-12-02','199800',NULL,39200,35600,39200,35000,24838,NULL,NULL,35650.0,39200.0,35000.0,NULL);
 INSERT INTO "stock_daily" VALUES('2026-12-02','255220',NULL,974,981,1001,962,653416,NULL,NULL,965.0,1001.0,958.0,NULL);
-INSERT INTO "stock_daily" VALUES('2026-12-02','247540',NULL,91500,95100,96700,90500,362813,NULL,NULL,91000.0,96700.0,90500.0,NULL);
+INSERT INTO "stock_daily" VALUES('2026-12-02','247540','에코프로비엠',91400,95100,96700,90500,373476,9846652153600,107731424,91000.0,96700.0,90500.0,34633812000);
 INSERT INTO "stock_daily" VALUES('2026-12-02','210980',NULL,1925,1924,2020,1890,159593,NULL,NULL,1931.0,2020.0,1890.0,NULL);
-INSERT INTO "stock_daily" VALUES('2026-12-02','038880',NULL,2700,2460,2775,2450,42371,NULL,NULL,2770.0,2855.0,2450.0,NULL);
-INSERT INTO "stock_daily" VALUES('2026-12-02','207940',NULL,1304000,1304000,1312000,1281000,57849,NULL,NULL,1311000.0,1312000.0,1281000.0,NULL);
-INSERT INTO "stock_daily" VALUES('2026-12-02','338220',NULL,7140,7330,7360,7100,160113,NULL,NULL,7130.0,7360.0,7050.0,NULL);
-INSERT INTO "stock_daily" VALUES('2026-12-02','115180',NULL,19040,18310,19690,17650,476580,NULL,NULL,18910.0,19690.0,17650.0,NULL);
-INSERT INTO "stock_daily" VALUES('2026-12-02','114810',NULL,8920,9050,9230,8810,277680,NULL,NULL,8800.0,9230.0,8800.0,NULL);
-INSERT INTO "stock_daily" VALUES('2026-12-02','000490',NULL,4630,4725,4775,4590,439556,NULL,NULL,4605.0,4775.0,4585.0,NULL);
+INSERT INTO "stock_daily" VALUES('2026-12-02','038880','아이에이',2700,2460,2775,2450,47638,20288942100,7514423,2770.0,2855.0,2450.0,125886416);
+INSERT INTO "stock_daily" VALUES('2026-12-02','207940','삼성바이오로직스',1305000,1304000,1312000,1281000,59324,63372041055000,48560951,1311000.0,1312000.0,1281000.0,77066437500);
+INSERT INTO "stock_daily" VALUES('2026-12-02','338220','뷰노',7140,7330,7360,7100,177722,99973016220,14001823,7130.0,7360.0,7050.0,1280353210);
+INSERT INTO "stock_daily" VALUES('2026-12-02','115180','큐리언트',19020,18310,19690,17650,484052,713899552020,37534151,18910.0,19690.0,17650.0,9225600630);
+INSERT INTO "stock_daily" VALUES('2026-12-02','114810','한솔아이원스',8920,9050,9230,8810,281834,251037112080,28143174,8800.0,9230.0,8800.0,2536856510);
+INSERT INTO "stock_daily" VALUES('2026-12-02','000490','대동',4610,4725,4775,4590,483595,132891847650,28826865,4605.0,4775.0,4585.0,2250883173);
+INSERT INTO "stock_daily" VALUES('2026-12-03','053950',NULL,1537,1551,1551,1490,18554,NULL,NULL,1537.0,1551.0,1490.0,NULL);
+INSERT INTO "stock_daily" VALUES('2026-12-03','448730',NULL,4240,4325,4325,4175,33414,NULL,NULL,4240.0,4325.0,4175.0,NULL);
+INSERT INTO "stock_daily" VALUES('2026-12-03','009730',NULL,1698,1840,1840,1692,78990,NULL,NULL,1698.0,1840.0,1692.0,NULL);
+INSERT INTO "stock_daily" VALUES('2026-12-03','466100',NULL,25800,24900,25800,24750,493217,NULL,NULL,25800.0,25800.0,24750.0,NULL);
+INSERT INTO "stock_daily" VALUES('2026-12-03','078590',NULL,3700,3610,3800,3525,366680,NULL,NULL,3700.0,3800.0,3525.0,NULL);
+INSERT INTO "stock_daily" VALUES('2026-12-03','321370',NULL,1431,1335,1510,1320,3779997,NULL,NULL,1431.0,1510.0,1320.0,NULL);
+INSERT INTO "stock_daily" VALUES('2026-12-03','187660',NULL,6990,6710,7120,6590,701378,NULL,NULL,6990.0,7120.0,6590.0,NULL);
+INSERT INTO "stock_daily" VALUES('2026-12-03','012200',NULL,3250,3215,3335,3180,2907824,NULL,NULL,3250.0,3335.0,3180.0,NULL);
+INSERT INTO "stock_daily" VALUES('2026-12-03','047920',NULL,7270,7290,7370,7110,213184,NULL,NULL,7270.0,7370.0,7110.0,NULL);
+INSERT INTO "stock_daily" VALUES('2026-12-03','199800',NULL,37000,35750,39900,35150,21645,NULL,NULL,37000.0,39900.0,35150.0,NULL);
+INSERT INTO "stock_daily" VALUES('2026-12-03','255220',NULL,967,966,983,957,827819,NULL,NULL,967.0,983.0,957.0,NULL);
+INSERT INTO "stock_daily" VALUES('2026-12-03','247540',NULL,95200,92600,95600,92000,317713,NULL,NULL,95200.0,95600.0,92000.0,NULL);
+INSERT INTO "stock_daily" VALUES('2026-12-03','210980',NULL,1925,1925,1948,1840,65072,NULL,NULL,1925.0,1948.0,1840.0,NULL);
+INSERT INTO "stock_daily" VALUES('2026-12-03','038880',NULL,2715,2700,2755,2610,19118,NULL,NULL,2715.0,2755.0,2610.0,NULL);
+INSERT INTO "stock_daily" VALUES('2026-12-03','207940',NULL,1306000,1320000,1325000,1291000,53476,NULL,NULL,1306000.0,1325000.0,1291000.0,NULL);
+INSERT INTO "stock_daily" VALUES('2026-12-03','338220',NULL,7360,7280,7360,7060,152535,NULL,NULL,7360.0,7360.0,7060.0,NULL);
+INSERT INTO "stock_daily" VALUES('2026-12-03','115180',NULL,21750,19140,22150,19030,592465,NULL,NULL,21750.0,22150.0,19030.0,NULL);
+INSERT INTO "stock_daily" VALUES('2026-12-03','114810',NULL,9780,9090,9850,8910,399921,NULL,NULL,9780.0,9850.0,8910.0,NULL);
+INSERT INTO "stock_daily" VALUES('2026-12-03','000490',NULL,4730,4600,4785,4550,379303,NULL,NULL,4730.0,4785.0,4550.0,NULL);
 CREATE TABLE strategy_trades (
     case_id          INTEGER NOT NULL REFERENCES cases(case_id),
     strategy         TEXT NOT NULL,    -- s1 / s2 / s3
@@ -6139,6 +6177,6 @@ INSERT INTO "strategy_trades" VALUES(65,'s2','2026-09-29',5,'{"entry": 1143, "rs
 INSERT INTO "strategy_trades" VALUES(70,'s3','2026-10-30',5,'{"gap": -6.1, "rights_close": 294000, "issue_price": 1174000, "stock_close": 1487000, "listing_date": "2026-11-30", "dilution": 0.049, "debt_pct": 0.0, "op_income": 586443842141, "market": "Y", "backfilled": false}','2026-11-02T11:43:43+09:00');
 INSERT INTO "strategy_trades" VALUES(70,'s2','2026-11-30',5,'{"entry": 1340000, "rsi": 44.6, "atr": 59228.0, "stop": 1221544, "gate": true, "verdict": "yellow_q", "listing_date": "2026-11-30", "dilution": 0.049, "debt_pct": 0.0, "op_income": 586443842141, "market": "Y", "backfilled": false}','2026-12-01T07:52:41+09:00');
 DELETE FROM "sqlite_sequence";
-INSERT INTO "sqlite_sequence" VALUES('cases',201);
+INSERT INTO "sqlite_sequence" VALUES('cases',204);
 INSERT INTO "sqlite_sequence" VALUES('notifications',76);
 COMMIT;
