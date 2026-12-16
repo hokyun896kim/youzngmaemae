@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:18:00+09:00",
+ "generated_at": "2026-12-17T04:36:45+09:00",
  "last_rights_date": "2026-11-16",
  "first_rights_date": "2026-07-21",
  "counts": {
@@ -484,9 +484,9 @@
     "p_date": "2026-12-16",
     "r": null,
     "r_date": null,
-    "atr": 379,
+    "atr": 378,
     "atr_n": 10,
-    "atr_pct": 9.71,
+    "atr_pct": 9.69,
     "confirmed": false,
     "rows": [
      {
@@ -503,7 +503,7 @@
       "cost_disc": null,
       "cushion": null,
       "cushion_atr": null,
-      "r_for_1atr": 951
+      "r_for_1atr": 952
      },
      {
       "label": "② 현재 시점 예상 최종가 기준",
@@ -519,7 +519,7 @@
       "cost_disc": null,
       "cushion": null,
       "cushion_atr": null,
-      "r_for_1atr": 951,
+      "r_for_1atr": 952,
       "note": "권리락 전 — 2차 미산정, 예상 최종 = 1차"
      },
      {
@@ -564,24 +564,24 @@
       "key": "rights_end",
       "label": "인수권 매매종료",
       "date": "2027-01-27",
-      "left": 29
+      "left": 28
      },
      {
       "key": "subs_start",
       "label": "청약 시작",
       "date": "2027-02-10",
-      "left": 39
+      "left": 38
      },
      {
       "key": "listing_date",
       "label": "신주 상장",
       "date": "2027-03-04",
-      "left": 55
+      "left": 54
      }
     ],
     "exec": null,
     "exposure": {
-     "t_listing": 55,
+     "t_listing": 54,
      "time_adj_cushion": null,
      "note": "√T 정규화는 대략적 기간 보정 — 연구용, 진입 기준으로 쓰지 않음"
     },
@@ -596,7 +596,7 @@
      "row_kind": "예상 최종",
      "code": "prewatch",
      "label": "A 사전감시",
-     "why": "R 없음(인수권 상장 2027-01-21) — 감시만, 랭킹 대상 아님 · 쿠션이 ATR 1배 남는 R 상한 951원"
+     "why": "R 없음(인수권 상장 2027-01-21) — 감시만, 랭킹 대상 아님 · 쿠션이 ATR 1배 남는 R 상한 952원"
     }
    },
    "supply": {
@@ -1126,9 +1126,9 @@
     "p_date": "2026-12-16",
     "r": null,
     "r_date": null,
-    "atr": 639,
+    "atr": 641,
     "atr_n": 10,
-    "atr_pct": 7.71,
+    "atr_pct": 7.73,
     "confirmed": false,
     "rows": [
      {
@@ -1145,7 +1145,7 @@
       "cost_disc": null,
       "cushion": null,
       "cushion_atr": null,
-      "r_for_1atr": 931
+      "r_for_1atr": 929
      },
      {
       "label": "② 현재 시점 예상 최종가 기준",
@@ -1161,7 +1161,7 @@
       "cost_disc": null,
       "cushion": null,
       "cushion_atr": null,
-      "r_for_1atr": 1261
+      "r_for_1atr": 1259
      },
      {
       "label": "③ 실제 확정가 기준",
@@ -1210,24 +1210,24 @@
       "key": "rights_end",
       "label": "인수권 매매종료",
       "date": "2027-01-12",
-      "left": 18
+      "left": 17
      },
      {
       "key": "subs_start",
       "label": "청약 시작",
       "date": "2027-01-21",
-      "left": 25
+      "left": 24
      },
      {
       "key": "listing_date",
       "label": "신주 상장",
       "date": "2027-02-16",
-      "left": 43
+      "left": 42
      }
     ],
     "exec": null,
     "exposure": {
-     "t_listing": 43,
+     "t_listing": 42,
      "time_adj_cushion": null,
      "note": "√T 정규화는 대략적 기간 보정 — 연구용, 진입 기준으로 쓰지 않음"
     },
@@ -1242,7 +1242,7 @@
      "row_kind": "예상 최종",
      "code": "prewatch",
      "label": "A 사전감시",
-     "why": "R 없음(인수권 상장 2027-01-06) — 감시만, 랭킹 대상 아님 · 쿠션이 ATR 1배 남는 R 상한 1,261원"
+     "why": "R 없음(인수권 상장 2027-01-06) — 감시만, 랭킹 대상 아님 · 쿠션이 ATR 1배 남는 R 상한 1,259원"
     }
    },
    "supply": {
@@ -4317,8 +4317,8 @@
      "ok": false
     },
     "recheck": "신주 상장일 시가 · +5 · +20거래일 가상 성과로 판정 검증",
-    "stage": "5",
-    "stage_name": "⑤ 청약 후 · 상장 대기",
+    "stage": "listed",
+    "stage_name": "신주 상장 후",
     "issue": {
      "value": 9940,
      "kind": "확정",
@@ -4329,34 +4329,8 @@
       "label": "확정"
      }
     },
-    "breakeven": {
-     "stage": "5",
-     "how": "본주 매수 (상장 대기)",
-     "value": 19060,
-     "text": "현재가 19,060"
-    },
-    "table": [
-     {
-      "name": "좋음(상위 25%)",
-      "pct": 3.0,
-      "price": 19632
-     },
-     {
-      "name": "보통(중앙값)",
-      "pct": -5.6,
-      "price": 17993
-     },
-     {
-      "name": "나쁨(하위 25%)",
-      "pct": -15.6,
-      "price": 16087
-     },
-     {
-      "name": "최악",
-      "pct": -34.2,
-      "price": 12541
-     }
-    ],
+    "breakeven": null,
+    "table": [],
     "table_note": "기출 31건 실제 분포 — 인수권 마지막 날 인수권 매수+청약 → 신주 상장일 시가 수익률의 75/50/25 퍼센타일·최저 (data/backtest.json)",
     "overhang": {
      "days": 10.2,
@@ -4485,7 +4459,7 @@
       "key": "listing_date",
       "label": "신주 상장",
       "date": "2026-12-17",
-      "left": 2
+      "left": 1
      }
     ],
     "implied": {
@@ -5873,7 +5847,7 @@
     "r_date": null,
     "atr": 486,
     "atr_n": 10,
-    "atr_pct": 6.93,
+    "atr_pct": 6.92,
     "confirmed": false,
     "rows": [
      {
@@ -6553,7 +6527,7 @@
     "r_date": null,
     "atr": 189,
     "atr_n": 10,
-    "atr_pct": 6.89,
+    "atr_pct": 6.87,
     "confirmed": false,
     "rows": [
      {
@@ -6631,24 +6605,24 @@
       "key": "rights_end",
       "label": "인수권 매매종료",
       "date": "2027-02-19",
-      "left": 46
+      "left": 45
      },
      {
       "key": "subs_start",
       "label": "청약 시작",
       "date": "2027-03-03",
-      "left": 54
+      "left": 53
      },
      {
       "key": "listing_date",
       "label": "신주 상장",
       "date": "2027-03-19",
-      "left": 66
+      "left": 65
      }
     ],
     "exec": null,
     "exposure": {
-     "t_listing": 66,
+     "t_listing": 65,
      "time_adj_cushion": null,
      "note": "√T 정규화는 대략적 기간 보정 — 연구용, 진입 기준으로 쓰지 않음"
     },
@@ -7333,9 +7307,9 @@
     "p_date": "2026-12-16",
     "r": null,
     "r_date": null,
-    "atr": 405,
+    "atr": 397,
     "atr_n": 10,
-    "atr_pct": 12.24,
+    "atr_pct": 12.02,
     "confirmed": true,
     "rows": [
      {
@@ -7405,12 +7379,12 @@
       "key": "listing_date",
       "label": "신주 상장",
       "date": "2027-01-04",
-      "left": 12
+      "left": 11
      }
     ],
     "exec": null,
     "exposure": {
-     "t_listing": 12,
+     "t_listing": 11,
      "time_adj_cushion": null,
      "note": "√T 정규화는 대략적 기간 보정 — 연구용, 진입 기준으로 쓰지 않음"
     },
