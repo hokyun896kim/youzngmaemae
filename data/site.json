@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-24T01:50:54+09:00",
+ "generated_at": "2026-12-24T12:41:19+09:00",
  "last_rights_date": "2026-11-16",
  "first_rights_date": "2026-07-21",
  "counts": {
   "cases": 168,
   "disclosures": 615,
   "rights_daily": 84,
-  "stock_daily": 3061,
+  "stock_daily": 3081,
   "excluded_disclosures": 899,
   "paper_trades": 13,
   "strategy_trades": 4
@@ -264,11 +264,6 @@
    "rights_series": [],
    "stock_series": [
     {
-     "d": "2026-11-12",
-     "close": 6940,
-     "price_type": "종가"
-    },
-    {
      "d": "2026-11-13",
      "close": 7230,
      "price_type": "종가"
@@ -410,8 +405,13 @@
     },
     {
      "d": "2026-12-23",
-     "close": 4650,
+     "close": 4550,
      "price_type": "종가"
+    },
+    {
+     "d": "2026-12-24",
+     "close": 4590,
+     "price_type": "장중값"
     }
    ],
    "facts": {
@@ -452,11 +452,11 @@
      "r": 1.0632,
      "disclosed": 3165,
      "issue_kind": "예정",
-     "value": 2755,
+     "value": 2720,
      "kind": "1차 추정",
-     "i1": 2755,
-     "px": 3674,
-     "text": "1차 추정 2,755원 = 현재가 4,650 × (1−25%) ÷ (1 + 증자비율 106.3%×25%) (공시 3,165원은 예정발행가라 안 씀)",
+     "i1": 2720,
+     "px": 3626,
+     "text": "1차 추정 2,720원 = 현재가 4,590 × (1−25%) ÷ (1 + 증자비율 106.3%×25%) (공시 3,165원은 예정발행가라 안 씀)",
      "stage": {
       "code": "planned",
       "label": "예정"
@@ -465,56 +465,56 @@
     "breakeven": {
      "stage": "1",
      "how": "본주 매수 + 청약",
-     "value": 3674,
-     "text": "권리락 이론가 Px = 4,650 ÷ (1 + 증자비율 106.3%×25%)"
+     "value": 3626,
+     "text": "권리락 이론가 Px = 4,590 ÷ (1 + 증자비율 106.3%×25%)"
     },
     "table": [
      {
       "name": "좋음(상위 25%)",
       "pct": 6.8,
-      "price": 3924
+      "price": 3873
      },
      {
       "name": "보통(중앙값)",
       "pct": -1.7,
-      "price": 3612
+      "price": 3564
      },
      {
       "name": "나쁨(하위 25%)",
       "pct": -9.3,
-      "price": 3332
+      "price": 3289
      },
      {
       "name": "최악",
       "pct": -42.3,
-      "price": 2120
+      "price": 2092
      }
     ],
     "table_note": "기출 234건 실제 분포 — 인수권 마지막 날 인수권 매수+청약 → 신주 상장일 시가 수익률의 75/50/25 퍼센타일·최저 (data/backtest.json)",
     "overhang": {
-     "days": 76.9,
-     "avg_volume": 369592,
+     "days": 76.7,
+     "avg_volume": 370968,
      "new_shares": 28436000,
      "n": 20,
      "red": true
     }
    },
    "a_margin": {
-    "p": 4650,
-    "p_date": "2026-12-23",
+    "p": 4590,
+    "p_date": "2026-12-24",
     "r": null,
     "r_date": null,
-    "atr": 599,
+    "atr": 550,
     "atr_n": 10,
-    "atr_pct": 12.88,
+    "atr_pct": 11.98,
     "confirmed": false,
     "rows": [
      {
       "label": "① 1차가 기준 (1차 추정 — 공시가 예정발행가라 안 씀)",
       "kind": "1차",
-      "issue": 2755,
-      "p_minus_i": 1895,
-      "iv": 1895,
+      "issue": 2720,
+      "p_minus_i": 1870,
+      "iv": 1870,
       "iv_zero": false,
       "iv_premium": null,
       "gap": null,
@@ -523,14 +523,14 @@
       "cost_disc": null,
       "cushion": null,
       "cushion_atr": null,
-      "r_for_1atr": 1296
+      "r_for_1atr": 1320
      },
      {
       "label": "② 현재 시점 예상 최종가 기준",
       "kind": "예상 최종",
-      "issue": 2755,
-      "p_minus_i": 1895,
-      "iv": 1895,
+      "issue": 2720,
+      "p_minus_i": 1870,
+      "iv": 1870,
       "iv_zero": false,
       "iv_premium": null,
       "gap": null,
@@ -539,7 +539,7 @@
       "cost_disc": null,
       "cushion": null,
       "cushion_atr": null,
-      "r_for_1atr": 1296,
+      "r_for_1atr": 1320,
       "note": "권리락 전 — 2차 미산정, 예상 최종 = 1차"
      },
      {
@@ -558,9 +558,9 @@
      "text": "공시만 (KRX 인수권 시세 전 — 상장폐지일 미수집)"
     },
     "final": {
-     "i1": 2755,
+     "i1": 2720,
      "i2": null,
-     "i_hat": 2755,
+     "i_hat": 2720,
      "d": 0.25,
      "vwap": null,
      "vwap_src": null,
@@ -576,8 +576,8 @@
      "code": "planned",
      "label": "예정"
     },
-    "decision_asof": "2026-12-23",
-    "price_type": "종가",
+    "decision_asof": "2026-12-24",
+    "price_type": "장중값",
     "gap_shift": null,
     "days": [
      {
@@ -607,8 +607,8 @@
     },
     "funding": {
      "q": 1.0688743203,
-     "issue": 2755,
-     "p_pre": 4650,
+     "issue": 2720,
+     "p_pre": 4590,
      "basis": "현재 본주",
      "pct": 63.3
     },
@@ -616,7 +616,7 @@
      "row_kind": "예상 최종",
      "code": "prewatch",
      "label": "A 사전감시",
-     "why": "R 없음(인수권 상장 2027-02-19) — 감시만, 랭킹 대상 아님 · 쿠션이 ATR 1배 남는 R 상한 1,296원"
+     "why": "R 없음(인수권 상장 2027-02-19) — 감시만, 랭킹 대상 아님 · 쿠션이 ATR 1배 남는 R 상한 1,320원"
     }
    },
    "supply": {
@@ -633,13 +633,13 @@
     "n": 20,
     "baseline_complete": false,
     "baseline_label": "현재 최근20(예비)",
-    "baseline_start": "2026-11-26",
-    "baseline_end": "2026-12-23",
-    "value_days": 65.9,
-    "volume_days": 76.9,
+    "baseline_start": "2026-11-27",
+    "baseline_end": "2026-12-24",
+    "value_days": 65.4,
+    "volume_days": 76.7,
     "red": true,
     "red_threshold_days": 60,
-    "avg_volume": 369592,
+    "avg_volume": 370968,
     "listing_turnover": null,
     "listing_volume_multiple": null,
     "listing_vwap": null,
@@ -670,23 +670,23 @@
     "shock3": {
      "from": "2026-12-17",
      "to": "2026-12-23",
-     "stock": -13.4,
+     "stock": -15.3,
      "index": -0.4,
-     "ar": -13.0
+     "ar": -14.9
     },
     "persistence": {
      "from": "2026-12-21",
-     "to": "2026-12-23",
-     "stock": -4.2,
-     "index": -2.5,
-     "ar": -1.8
+     "to": "2026-12-24",
+     "stock": -5.5,
+     "index": -3.2,
+     "ar": -2.3
     },
     "total": {
      "from": "2026-12-17",
-     "to": "2026-12-23",
-     "stock": -13.4,
-     "index": -0.4,
-     "ar": -13.0
+     "to": "2026-12-24",
+     "stock": -14.5,
+     "index": -1.1,
+     "ar": -13.4
     },
     "ex_adjusted": false,
     "note": "초과수익 = 종목 − 시장지수 단순 차감(업종지수 미수집). 권리락은 이론가 비율 보정",
@@ -855,11 +855,6 @@
    "rights_series": [],
    "stock_series": [
     {
-     "d": "2026-11-12",
-     "close": 6590,
-     "price_type": "종가"
-    },
-    {
      "d": "2026-11-13",
      "close": 6580,
      "price_type": "종가"
@@ -1003,6 +998,11 @@
      "d": "2026-12-23",
      "close": 3790,
      "price_type": "종가"
+    },
+    {
+     "d": "2026-12-24",
+     "close": 3790,
+     "price_type": "장중값"
     }
    ],
    "facts": {
@@ -1086,7 +1086,7 @@
    },
    "a_margin": {
     "p": 3790,
-    "p_date": "2026-12-23",
+    "p_date": "2026-12-24",
     "r": null,
     "r_date": null,
     "atr": 330,
@@ -1161,8 +1161,8 @@
      "code": "planned",
      "label": "예정"
     },
-    "decision_asof": "2026-12-23",
-    "price_type": "종가",
+    "decision_asof": "2026-12-24",
+    "price_type": "장중값",
     "gap_shift": null,
     "days": [
      {
@@ -1233,17 +1233,17 @@
     },
     "persistence": {
      "from": "2026-11-30",
-     "to": "2026-12-23",
+     "to": "2026-12-24",
      "stock": -25.1,
-     "index": 0.0,
-     "ar": -25.1
+     "index": 0.6,
+     "ar": -25.7
     },
     "total": {
      "from": "2026-11-26",
-     "to": "2026-12-23",
+     "to": "2026-12-24",
      "stock": -29.6,
-     "index": 10.9,
-     "ar": -40.4
+     "index": 11.5,
+     "ar": -41.0
     },
     "ex_adjusted": false,
     "note": "초과수익 = 종목 − 시장지수 단순 차감(업종지수 미수집). 권리락은 이론가 비율 보정",
@@ -1445,11 +1445,6 @@
    "rights_series": [],
    "stock_series": [
     {
-     "d": "2026-11-12",
-     "close": 9830,
-     "price_type": "종가"
-    },
-    {
      "d": "2026-11-13",
      "close": 10000,
      "price_type": "종가"
@@ -1591,8 +1586,13 @@
     },
     {
      "d": "2026-12-23",
-     "close": 7750,
+     "close": 7920,
      "price_type": "종가"
+    },
+    {
+     "d": "2026-12-24",
+     "close": 7860,
+     "price_type": "장중값"
     }
    ],
    "facts": {
@@ -1633,30 +1633,30 @@
      "r": 0.2338,
      "disclosed": 6720,
      "issue_kind": "1차",
-     "value": 6200,
+     "value": 6288,
      "kind": "최종 추정",
      "i1": 6720,
-     "i2": 6200,
+     "i2": 6288,
      "second": {
-      "i2": 6200,
-      "base": 7750,
-      "vwap": 8267,
+      "i2": 6288,
+      "base": 7860,
+      "vwap": 8079,
       "vwap_src": "종가×거래량 근사 (거래대금 미수집일 포함)",
-      "close_base": 7750,
-      "base_date": "2026-12-23",
+      "close_base": 7860,
+      "base_date": "2026-12-24",
       "window": [
-       "2026-12-17",
        "2026-12-18",
        "2026-12-21",
        "2026-12-22",
-       "2026-12-23"
+       "2026-12-23",
+       "2026-12-24"
       ],
       "fix_date": "2027-01-18",
       "projected": true,
       "d": 0.2
      },
      "floor": null,
-     "text": "최종 추정 6,200원 = min(1차(공시) 6,720, 2차 6,200) · 2차 = min(1주 VWAP 8,267, 최근 종가 7,750) × (1−20%) — 산정일 전이라 오늘 기준 예상",
+     "text": "최종 추정 6,288원 = min(1차(공시) 6,720, 2차 6,288) · 2차 = min(1주 VWAP 8,079, 최근 종가 7,860) × (1−20%) — 산정일 전이라 오늘 기준 예상",
      "stage": {
       "code": "final_est",
       "label": "예상최종"
@@ -1665,56 +1665,56 @@
     "breakeven": {
      "stage": "2",
      "how": "본주 매수 (상장 대기)",
-     "value": 7750,
-     "text": "현재가 7,750"
+     "value": 7860,
+     "text": "현재가 7,860"
     },
     "table": [
      {
       "name": "좋음(상위 25%)",
       "pct": 6.8,
-      "price": 8277
+      "price": 8394
      },
      {
       "name": "보통(중앙값)",
       "pct": -1.7,
-      "price": 7618
+      "price": 7726
      },
      {
       "name": "나쁨(하위 25%)",
       "pct": -9.3,
-      "price": 7029
+      "price": 7129
      },
      {
       "name": "최악",
       "pct": -42.3,
-      "price": 4472
+      "price": 4535
      }
     ],
     "table_note": "기출 234건 실제 분포 — 인수권 마지막 날 인수권 매수+청약 → 신주 상장일 시가 수익률의 75/50/25 퍼센타일·최저 (data/backtest.json)",
     "overhang": {
-     "days": 28.6,
-     "avg_volume": 230126,
+     "days": 29.0,
+     "avg_volume": 226807,
      "new_shares": 6579000,
      "n": 20,
      "red": false
     }
    },
    "a_margin": {
-    "p": 7750,
-    "p_date": "2026-12-23",
+    "p": 7860,
+    "p_date": "2026-12-24",
     "r": null,
     "r_date": null,
-    "atr": 539,
+    "atr": 535,
     "atr_n": 10,
-    "atr_pct": 6.95,
+    "atr_pct": 6.81,
     "confirmed": false,
     "rows": [
      {
       "label": "① 1차가 기준",
       "kind": "1차",
       "issue": 6720,
-      "p_minus_i": 1030,
-      "iv": 1030,
+      "p_minus_i": 1140,
+      "iv": 1140,
       "iv_zero": false,
       "iv_premium": null,
       "gap": null,
@@ -1723,14 +1723,14 @@
       "cost_disc": null,
       "cushion": null,
       "cushion_atr": null,
-      "r_for_1atr": 491
+      "r_for_1atr": 605
      },
      {
       "label": "② 현재 시점 예상 최종가 기준",
       "kind": "예상 최종",
-      "issue": 6200,
-      "p_minus_i": 1550,
-      "iv": 1550,
+      "issue": 6288,
+      "p_minus_i": 1572,
+      "iv": 1572,
       "iv_zero": false,
       "iv_premium": null,
       "gap": null,
@@ -1739,7 +1739,7 @@
       "cost_disc": null,
       "cushion": null,
       "cushion_atr": null,
-      "r_for_1atr": 1011
+      "r_for_1atr": 1037
      },
      {
       "label": "③ 실제 확정가 기준",
@@ -1758,19 +1758,19 @@
     },
     "final": {
      "i1": 6720,
-     "i2": 6200,
-     "i_hat": 6200,
+     "i2": 6288,
+     "i_hat": 6288,
      "d": 0.2,
-     "vwap": 8267,
+     "vwap": 8079,
      "vwap_src": "종가×거래량 근사 (거래대금 미수집일 포함)",
-     "close_base": 7750,
-     "base_date": "2026-12-23",
+     "close_base": 7860,
+     "base_date": "2026-12-24",
      "window": [
-      "2026-12-17",
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
      ],
      "fix_date": "2027-01-18",
      "projected": true,
@@ -1781,8 +1781,8 @@
      "code": "final_est",
      "label": "예상최종"
     },
-    "decision_asof": "2026-12-23",
-    "price_type": "종가",
+    "decision_asof": "2026-12-24",
+    "price_type": "장중값",
     "gap_shift": null,
     "days": [
      {
@@ -1812,21 +1812,21 @@
     },
     "funding": {
      "q": 0.2157230796,
-     "issue": 6200,
+     "issue": 6288,
      "p_pre": 8780,
      "basis": "권리락 전 종가",
-     "pct": 15.2
+     "pct": 15.4
     },
     "stage": {
      "row_kind": "예상 최종",
      "code": "prewatch",
      "label": "A 사전감시",
-     "why": "R 없음(인수권 상장 2027-01-06) — 감시만, 랭킹 대상 아님 · 쿠션이 ATR 1배 남는 R 상한 1,011원"
+     "why": "R 없음(인수권 상장 2027-01-06) — 감시만, 랭킹 대상 아님 · 쿠션이 ATR 1배 남는 R 상한 1,037원"
     }
    },
    "supply": {
-    "median_volume": 231613,
-    "volume_days_median": 28.4,
+    "median_volume": 214532,
+    "volume_days_median": 30.7,
     "effective_shares": null,
     "effective_note": "보호예수·법적 매각제한 물량 미파싱 → 신주 전체로 계산 (말로 한 '장기보유'는 차감하지 않음)",
     "excess_turnover_d0": null,
@@ -1838,13 +1838,13 @@
     "n": 20,
     "baseline_complete": false,
     "baseline_label": "현재 최근20(예비)",
-    "baseline_start": "2026-11-26",
-    "baseline_end": "2026-12-23",
-    "value_days": 25.8,
-    "volume_days": 28.6,
+    "baseline_start": "2026-11-27",
+    "baseline_end": "2026-12-24",
+    "value_days": 26.5,
+    "volume_days": 29.0,
     "red": false,
     "red_threshold_days": 60,
-    "avg_volume": 230126,
+    "avg_volume": 226807,
     "listing_turnover": null,
     "listing_volume_multiple": null,
     "listing_vwap": null,
@@ -1881,17 +1881,17 @@
     },
     "persistence": {
      "from": "2026-10-26",
-     "to": "2026-12-23",
-     "stock": -20.5,
-     "index": 1.8,
-     "ar": -22.3
+     "to": "2026-12-24",
+     "stock": -19.4,
+     "index": 1.1,
+     "ar": -20.4
     },
     "total": {
      "from": "2026-10-22",
-     "to": "2026-12-23",
-     "stock": -32.0,
-     "index": -3.1,
-     "ar": -28.9
+     "to": "2026-12-24",
+     "stock": -31.1,
+     "index": -3.8,
+     "ar": -27.3
     },
     "ex_adjusted": true,
     "note": "초과수익 = 종목 − 시장지수 단순 차감(업종지수 미수집). 권리락은 이론가 비율 보정",
@@ -2353,11 +2353,6 @@
    ],
    "stock_series": [
     {
-     "d": "2026-11-12",
-     "close": 2495,
-     "price_type": "종가"
-    },
-    {
      "d": "2026-11-13",
      "close": 2570,
      "price_type": "종가"
@@ -2499,8 +2494,13 @@
     },
     {
      "d": "2026-12-23",
-     "close": 871,
+     "close": 845,
      "price_type": "종가"
+    },
+    {
+     "d": "2026-12-24",
+     "close": 842,
+     "price_type": "장중값"
     }
    ],
    "facts": {
@@ -2889,9 +2889,9 @@
       "ret": null
      }
     ],
-    "mae": -41.2,
+    "mae": -43.2,
     "mfe": 50.5,
-    "path_end": "2026-12-23",
+    "path_end": "2026-12-24",
     "complete": false,
     "note": "사후 결과값(A_realized) — 확정발행가·상장 후 가격 사용, 진입조건에 쓰지 않음. MAE/MFE 는 종가 기준",
     "issue": 1060,
@@ -2924,17 +2924,17 @@
     },
     "persistence": {
      "from": "2026-09-28",
-     "to": "2026-12-23",
-     "stock": -47.0,
-     "index": -12.5,
-     "ar": -34.5
+     "to": "2026-12-24",
+     "stock": -48.8,
+     "index": -13.2,
+     "ar": -35.6
     },
     "total": {
      "from": "2026-09-22",
-     "to": "2026-12-23",
-     "stock": -47.0,
-     "index": -11.2,
-     "ar": -35.7
+     "to": "2026-12-24",
+     "stock": -48.8,
+     "index": -11.9,
+     "ar": -36.9
     },
     "ex_adjusted": true,
     "note": "초과수익 = 종목 − 시장지수 단순 차감(업종지수 미수집). 권리락은 이론가 비율 보정",
@@ -3183,11 +3183,6 @@
    ],
    "stock_series": [
     {
-     "d": "2026-11-12",
-     "close": 4495,
-     "price_type": "종가"
-    },
-    {
      "d": "2026-11-13",
      "close": 4490,
      "price_type": "종가"
@@ -3329,8 +3324,13 @@
     },
     {
      "d": "2026-12-23",
-     "close": 4660,
+     "close": 4650,
      "price_type": "종가"
+    },
+    {
+     "d": "2026-12-24",
+     "close": 4715,
+     "price_type": "장중값"
     }
    ],
    "facts": {
@@ -3454,10 +3454,10 @@
       {
        "label": "+20일",
        "date": "2026-12-23",
-       "price": 4660,
-       "ret": -2.1,
+       "price": 4650,
+       "ret": -2.3,
        "idx_ret": -5.6,
-       "excess": 3.5
+       "excess": 3.3
       }
      ],
      "issue_note": "확정발행가 4,755 반영 (판정 당시 5,140)",
@@ -3758,17 +3758,17 @@
     },
     "persistence": {
      "from": "2026-09-22",
-     "to": "2026-12-23",
-     "stock": -2.8,
-     "index": -25.6,
-     "ar": 22.8
+     "to": "2026-12-24",
+     "stock": -1.7,
+     "index": -25.2,
+     "ar": 23.5
     },
     "total": {
      "from": "2026-09-18",
-     "to": "2026-12-23",
-     "stock": -12.0,
-     "index": -24.2,
-     "ar": 12.2
+     "to": "2026-12-24",
+     "stock": -11.0,
+     "index": -23.8,
+     "ar": 12.9
     },
     "ex_adjusted": true,
     "note": "초과수익 = 종목 − 시장지수 단순 차감(업종지수 미수집). 권리락은 이론가 비율 보정",
@@ -4033,11 +4033,6 @@
    "rights_series": [],
    "stock_series": [
     {
-     "d": "2026-11-12",
-     "close": 1493,
-     "price_type": "종가"
-    },
-    {
      "d": "2026-11-13",
      "close": 1482,
      "price_type": "종가"
@@ -4179,8 +4174,13 @@
     },
     {
      "d": "2026-12-23",
-     "close": 1452,
+     "close": 1445,
      "price_type": "종가"
+    },
+    {
+     "d": "2026-12-24",
+     "close": 1465,
+     "price_type": "장중값"
     }
    ],
    "facts": {
@@ -4221,11 +4221,11 @@
      "r": 0.6628181743,
      "disclosed": 1499,
      "issue_kind": "예정",
-     "value": 1123,
+     "value": 1133,
      "kind": "1차 추정",
-     "i1": 1123,
-     "px": 1321,
-     "text": "1차 추정 1,123원 = 현재가 1,452 × (1−15%) ÷ (1 + 증자비율 66.3%×15%) (공시 1,499원은 예정발행가라 안 씀)",
+     "i1": 1133,
+     "px": 1333,
+     "text": "1차 추정 1,133원 = 현재가 1,465 × (1−15%) ÷ (1 + 증자비율 66.3%×15%) (공시 1,499원은 예정발행가라 안 씀)",
      "stage": {
       "code": "planned",
       "label": "예정"
@@ -4234,29 +4234,29 @@
     "breakeven": {
      "stage": "tbd",
      "how": "본주 매수 (상장 대기)",
-     "value": 1452,
-     "text": "현재가 1,452"
+     "value": 1465,
+     "text": "현재가 1,465"
     },
     "table": [
      {
       "name": "좋음(상위 25%)",
       "pct": 6.8,
-      "price": 1551
+      "price": 1565
      },
      {
       "name": "보통(중앙값)",
       "pct": -1.7,
-      "price": 1427
+      "price": 1440
      },
      {
       "name": "나쁨(하위 25%)",
       "pct": -9.3,
-      "price": 1317
+      "price": 1329
      },
      {
       "name": "최악",
       "pct": -42.3,
-      "price": 838
+      "price": 845
      }
     ],
     "table_note": "기출 234건 실제 분포 — 인수권 마지막 날 인수권 매수+청약 → 신주 상장일 시가 수익률의 75/50/25 퍼센타일·최저 (data/backtest.json)",
@@ -4292,17 +4292,17 @@
     },
     "persistence": {
      "from": "2026-09-21",
-     "to": "2026-12-23",
-     "stock": -31.2,
-     "index": -11.4,
-     "ar": -19.7
+     "to": "2026-12-24",
+     "stock": -30.6,
+     "index": -12.1,
+     "ar": -18.5
     },
     "total": {
      "from": "2026-09-17",
-     "to": "2026-12-23",
-     "stock": -36.3,
-     "index": -9.9,
-     "ar": -26.4
+     "to": "2026-12-24",
+     "stock": -35.7,
+     "index": -10.6,
+     "ar": -25.2
     },
     "ex_adjusted": false,
     "note": "초과수익 = 종목 − 시장지수 단순 차감(업종지수 미수집). 권리락은 이론가 비율 보정",
@@ -4622,11 +4622,6 @@
    ],
    "stock_series": [
     {
-     "d": "2026-11-12",
-     "close": 16440,
-     "price_type": "종가"
-    },
-    {
      "d": "2026-11-13",
      "close": 14510,
      "price_type": "종가"
@@ -4768,8 +4763,13 @@
     },
     {
      "d": "2026-12-23",
-     "close": 18620,
+     "close": 18560,
      "price_type": "종가"
+    },
+    {
+     "d": "2026-12-24",
+     "close": 17480,
+     "price_type": "장중값"
     }
    ],
    "facts": {
@@ -4884,7 +4884,11 @@
       },
       {
        "label": "+5일",
-       "pending": "대기 중 (2026-12-24)"
+       "date": "2026-12-24",
+       "price": 17480,
+       "ret": 49.1,
+       "idx_ret": 10.4,
+       "excess": 38.7
       },
       {
        "label": "+20일",
@@ -5102,8 +5106,8 @@
     "effective_shares": null,
     "effective_note": "보호예수·법적 매각제한 물량 미파싱 → 신주 전체로 계산 (말로 한 '장기보유'는 차감하지 않음)",
     "excess_turnover_d0": 0.006,
-    "excess_turnover_d0_d5": null,
-    "excess_d5_days": 5,
+    "excess_turnover_d0_d5": -0.217,
+    "excess_d5_days": 6,
     "new_shares": 7100000,
     "dilution": 18.7,
     "float_ratio": null,
@@ -5143,9 +5147,9 @@
      },
      {
       "label": "D+5",
-      "date": null,
-      "price": null,
-      "ret": null
+      "date": "2026-12-24",
+      "price": 17480,
+      "ret": 48.6
      },
      {
       "label": "D+10",
@@ -5156,7 +5160,7 @@
     ],
     "mae": -3.1,
     "mfe": 90.4,
-    "path_end": "2026-12-23",
+    "path_end": "2026-12-24",
     "complete": false,
     "note": "사후 결과값(A_realized) — 확정발행가·상장 후 가격 사용, 진입조건에 쓰지 않음. MAE/MFE 는 종가 기준",
     "issue": 9940,
@@ -5189,17 +5193,17 @@
     },
     "persistence": {
      "from": "2026-09-07",
-     "to": "2026-12-23",
-     "stock": -21.0,
-     "index": -9.9,
-     "ar": -11.1
+     "to": "2026-12-24",
+     "stock": -25.8,
+     "index": -10.6,
+     "ar": -15.3
     },
     "total": {
      "from": "2026-09-03",
-     "to": "2026-12-23",
-     "stock": 3.5,
-     "index": -6.3,
-     "ar": 9.8
+     "to": "2026-12-24",
+     "stock": -2.8,
+     "index": -7.0,
+     "ar": 4.1
     },
     "ex_adjusted": true,
     "note": "초과수익 = 종목 − 시장지수 단순 차감(업종지수 미수집). 권리락은 이론가 비율 보정",
@@ -5581,11 +5585,6 @@
    ],
    "stock_series": [
     {
-     "d": "2026-11-12",
-     "close": 1449000,
-     "price_type": "종가"
-    },
-    {
      "d": "2026-11-13",
      "close": 1411000,
      "price_type": "종가"
@@ -5727,8 +5726,13 @@
     },
     {
      "d": "2026-12-23",
-     "close": 1426000,
+     "close": 1440000,
      "price_type": "종가"
+    },
+    {
+     "d": "2026-12-24",
+     "close": 1431000,
+     "price_type": "장중값"
     }
    ],
    "facts": {
@@ -5952,16 +5956,16 @@
     },
     "persistence": {
      "from": "2026-08-31",
-     "to": "2026-12-23",
-     "stock": -5.3,
-     "index": -23.4,
+     "to": "2026-12-24",
+     "stock": -4.9,
+     "index": -23.0,
      "ar": 18.1
     },
     "total": {
      "from": "2026-08-27",
-     "to": "2026-12-23",
-     "stock": -9.8,
-     "index": -24.4,
+     "to": "2026-12-24",
+     "stock": -9.5,
+     "index": -24.0,
      "ar": 14.6
     },
     "ex_adjusted": true,
@@ -6232,11 +6236,6 @@
    "rights_series": [],
    "stock_series": [
     {
-     "d": "2026-11-12",
-     "close": 5510,
-     "price_type": "종가"
-    },
-    {
      "d": "2026-11-13",
      "close": 5470,
      "price_type": "종가"
@@ -6378,8 +6377,13 @@
     },
     {
      "d": "2026-12-23",
-     "close": 7470,
+     "close": 7590,
      "price_type": "종가"
+    },
+    {
+     "d": "2026-12-24",
+     "close": 6960,
+     "price_type": "장중값"
     }
    ],
    "facts": {
@@ -6420,11 +6424,11 @@
      "r": 0.4499,
      "disclosed": 4980,
      "issue_kind": "예정",
-     "value": 5036,
+     "value": 4692,
      "kind": "1차 추정",
-     "i1": 5036,
-     "px": 6715,
-     "text": "1차 추정 5,036원 = 현재가 7,470 × (1−25%) ÷ (1 + 증자비율 45.0%×25%) (공시 4,980원은 예정발행가라 안 씀)",
+     "i1": 4692,
+     "px": 6256,
+     "text": "1차 추정 4,692원 = 현재가 6,960 × (1−25%) ÷ (1 + 증자비율 45.0%×25%) (공시 4,980원은 예정발행가라 안 씀)",
      "stage": {
       "code": "planned",
       "label": "예정"
@@ -6433,56 +6437,56 @@
     "breakeven": {
      "stage": "tbd",
      "how": "본주 매수 (상장 대기)",
-     "value": 7470,
-     "text": "현재가 7,470"
+     "value": 6960,
+     "text": "현재가 6,960"
     },
     "table": [
      {
       "name": "좋음(상위 25%)",
       "pct": 6.8,
-      "price": 7978
+      "price": 7433
      },
      {
       "name": "보통(중앙값)",
       "pct": -1.7,
-      "price": 7343
+      "price": 6842
      },
      {
       "name": "나쁨(하위 25%)",
       "pct": -9.3,
-      "price": 6775
+      "price": 6313
      },
      {
       "name": "최악",
       "pct": -42.3,
-      "price": 4310
+      "price": 4016
      }
     ],
     "table_note": "기출 234건 실제 분포 — 인수권 마지막 날 인수권 매수+청약 → 신주 상장일 시가 수익률의 75/50/25 퍼센타일·최저 (data/backtest.json)",
     "overhang": {
-     "days": 25.4,
-     "avg_volume": 248477,
+     "days": 26.1,
+     "avg_volume": 241421,
      "new_shares": 6300000,
      "n": 20,
      "red": false
     }
    },
    "a_margin": {
-    "p": 7470,
-    "p_date": "2026-12-23",
+    "p": 6960,
+    "p_date": "2026-12-24",
     "r": null,
     "r_date": null,
-    "atr": 675,
+    "atr": 688,
     "atr_n": 10,
-    "atr_pct": 9.03,
+    "atr_pct": 9.88,
     "confirmed": false,
     "rows": [
      {
       "label": "① 1차가 기준 (1차 추정 — 공시가 예정발행가라 안 씀)",
       "kind": "1차",
-      "issue": 5036,
-      "p_minus_i": 2434,
-      "iv": 2434,
+      "issue": 4692,
+      "p_minus_i": 2268,
+      "iv": 2268,
       "iv_zero": false,
       "iv_premium": null,
       "gap": null,
@@ -6491,14 +6495,14 @@
       "cost_disc": null,
       "cushion": null,
       "cushion_atr": null,
-      "r_for_1atr": 1759
+      "r_for_1atr": 1580
      },
      {
       "label": "② 현재 시점 예상 최종가 기준",
       "kind": "예상 최종",
-      "issue": 5036,
-      "p_minus_i": 2434,
-      "iv": 2434,
+      "issue": 4692,
+      "p_minus_i": 2268,
+      "iv": 2268,
       "iv_zero": false,
       "iv_premium": null,
       "gap": null,
@@ -6507,7 +6511,7 @@
       "cost_disc": null,
       "cushion": null,
       "cushion_atr": null,
-      "r_for_1atr": 1759,
+      "r_for_1atr": 1580,
       "note": "권리락 전 — 2차 미산정, 예상 최종 = 1차"
      },
      {
@@ -6526,9 +6530,9 @@
      "text": "공시만 (KRX 인수권 시세 전 — 상장폐지일 미수집)"
     },
     "final": {
-     "i1": 5036,
+     "i1": 4692,
      "i2": null,
-     "i_hat": 5036,
+     "i_hat": 4692,
      "d": 0.25,
      "vwap": null,
      "vwap_src": null,
@@ -6544,8 +6548,8 @@
      "code": "planned",
      "label": "예정"
     },
-    "decision_asof": "2026-12-23",
-    "price_type": "종가",
+    "decision_asof": "2026-12-24",
+    "price_type": "장중값",
     "gap_shift": null,
     "days": [
      {
@@ -6571,8 +6575,8 @@
     "exposure": null,
     "funding": {
      "q": 0.4499414112,
-     "issue": 5036,
-     "p_pre": 7470,
+     "issue": 4692,
+     "p_pre": 6960,
      "basis": "현재 본주",
      "pct": 30.3
     },
@@ -6592,13 +6596,13 @@
     "n": 20,
     "baseline_complete": false,
     "baseline_label": "현재 최근20(예비)",
-    "baseline_start": "2026-11-26",
-    "baseline_end": "2026-12-23",
-    "value_days": 25.6,
-    "volume_days": 25.4,
+    "baseline_start": "2026-11-27",
+    "baseline_end": "2026-12-24",
+    "value_days": 24.2,
+    "volume_days": 26.1,
     "red": false,
     "red_threshold_days": 60,
-    "avg_volume": 248477,
+    "avg_volume": 241421,
     "listing_turnover": null,
     "listing_volume_multiple": null,
     "listing_vwap": null,
@@ -6635,17 +6639,17 @@
     },
     "persistence": {
      "from": "2026-08-31",
-     "to": "2026-12-23",
-     "stock": 33.6,
-     "index": -11.2,
-     "ar": 44.9
+     "to": "2026-12-24",
+     "stock": 24.5,
+     "index": -11.9,
+     "ar": 36.4
     },
     "total": {
      "from": "2026-08-27",
-     "to": "2026-12-23",
-     "stock": 1.2,
-     "index": -11.6,
-     "ar": 12.8
+     "to": "2026-12-24",
+     "stock": -5.7,
+     "index": -12.2,
+     "ar": 6.5
     },
     "ex_adjusted": false,
     "note": "초과수익 = 종목 − 시장지수 단순 차감(업종지수 미수집). 권리락은 이론가 비율 보정",
@@ -6927,11 +6931,6 @@
    "rights_series": [],
    "stock_series": [
     {
-     "d": "2026-11-12",
-     "close": 2590,
-     "price_type": "종가"
-    },
-    {
      "d": "2026-11-13",
      "close": 2540,
      "price_type": "종가"
@@ -7073,8 +7072,13 @@
     },
     {
      "d": "2026-12-23",
-     "close": 2735,
+     "close": 2820,
      "price_type": "종가"
+    },
+    {
+     "d": "2026-12-24",
+     "close": 2885,
+     "price_type": "장중값"
     }
    ],
    "facts": {
@@ -7115,11 +7119,11 @@
      "r": 0.507594018,
      "disclosed": 2775,
      "issue_kind": "예정",
-     "value": 1820,
+     "value": 1920,
      "kind": "1차 추정",
-     "i1": 1820,
-     "px": 2427,
-     "text": "1차 추정 1,820원 = 현재가 2,735 × (1−25%) ÷ (1 + 증자비율 50.8%×25%) (공시 2,775원은 예정발행가라 안 씀)",
+     "i1": 1920,
+     "px": 2560,
+     "text": "1차 추정 1,920원 = 현재가 2,885 × (1−25%) ÷ (1 + 증자비율 50.8%×25%) (공시 2,775원은 예정발행가라 안 씀)",
      "stage": {
       "code": "planned",
       "label": "예정"
@@ -7128,50 +7132,50 @@
     "breakeven": {
      "stage": "1",
      "how": "본주 매수 + 청약",
-     "value": 2427,
-     "text": "권리락 이론가 Px = 2,735 ÷ (1 + 증자비율 50.8%×25%)"
+     "value": 2560,
+     "text": "권리락 이론가 Px = 2,885 ÷ (1 + 증자비율 50.8%×25%)"
     },
     "table": [
      {
       "name": "좋음(상위 25%)",
       "pct": 6.8,
-      "price": 2592
+      "price": 2734
      },
      {
       "name": "보통(중앙값)",
       "pct": -1.7,
-      "price": 2386
+      "price": 2516
      },
      {
       "name": "나쁨(하위 25%)",
       "pct": -9.3,
-      "price": 2201
+      "price": 2322
      },
      {
       "name": "최악",
       "pct": -42.3,
-      "price": 1400
+      "price": 1477
      }
     ],
     "table_note": "기출 234건 실제 분포 — 인수권 마지막 날 인수권 매수+청약 → 신주 상장일 시가 수익률의 75/50/25 퍼센타일·최저 (data/backtest.json)",
     "overhang": null
    },
    "a_margin": {
-    "p": 2735,
-    "p_date": "2026-12-23",
+    "p": 2885,
+    "p_date": "2026-12-24",
     "r": null,
     "r_date": null,
-    "atr": 175,
+    "atr": 182,
     "atr_n": 10,
-    "atr_pct": 6.41,
+    "atr_pct": 6.3,
     "confirmed": false,
     "rows": [
      {
       "label": "① 1차가 기준 (1차 추정 — 공시가 예정발행가라 안 씀)",
       "kind": "1차",
-      "issue": 1820,
-      "p_minus_i": 915,
-      "iv": 915,
+      "issue": 1920,
+      "p_minus_i": 965,
+      "iv": 965,
       "iv_zero": false,
       "iv_premium": null,
       "gap": null,
@@ -7180,14 +7184,14 @@
       "cost_disc": null,
       "cushion": null,
       "cushion_atr": null,
-      "r_for_1atr": 740
+      "r_for_1atr": 783
      },
      {
       "label": "② 현재 시점 예상 최종가 기준",
       "kind": "예상 최종",
-      "issue": 1820,
-      "p_minus_i": 915,
-      "iv": 915,
+      "issue": 1920,
+      "p_minus_i": 965,
+      "iv": 965,
       "iv_zero": false,
       "iv_premium": null,
       "gap": null,
@@ -7196,7 +7200,7 @@
       "cost_disc": null,
       "cushion": null,
       "cushion_atr": null,
-      "r_for_1atr": 740,
+      "r_for_1atr": 783,
       "note": "권리락 전 — 2차 미산정, 예상 최종 = 1차"
      },
      {
@@ -7215,9 +7219,9 @@
      "text": "공시만 (KRX 인수권 시세 전 — 상장폐지일 미수집)"
     },
     "final": {
-     "i1": 1820,
+     "i1": 1920,
      "i2": null,
-     "i_hat": 1820,
+     "i_hat": 1920,
      "d": 0.25,
      "vwap": null,
      "vwap_src": null,
@@ -7233,8 +7237,8 @@
      "code": "planned",
      "label": "예정"
     },
-    "decision_asof": "2026-12-23",
-    "price_type": "종가",
+    "decision_asof": "2026-12-24",
+    "price_type": "장중값",
     "gap_shift": null,
     "days": [
      {
@@ -7264,8 +7268,8 @@
     },
     "funding": {
      "q": 0.507594018,
-     "issue": 1820,
-     "p_pre": 2735,
+     "issue": 1920,
+     "p_pre": 2885,
      "basis": "현재 본주",
      "pct": 33.8
     },
@@ -7273,7 +7277,7 @@
      "row_kind": "예상 최종",
      "code": "prewatch",
      "label": "A 사전감시",
-     "why": "R 없음(인수권 상장 2027-02-15) — 감시만, 랭킹 대상 아님 · 쿠션이 ATR 1배 남는 R 상한 740원"
+     "why": "R 없음(인수권 상장 2027-02-15) — 감시만, 랭킹 대상 아님 · 쿠션이 ATR 1배 남는 R 상한 783원"
     }
    },
    "supply": null,
@@ -7305,17 +7309,17 @@
     },
     "persistence": {
      "from": "2026-08-19",
-     "to": "2026-12-23",
-     "stock": -23.7,
-     "index": -10.2,
-     "ar": -13.5
+     "to": "2026-12-24",
+     "stock": -19.5,
+     "index": -10.8,
+     "ar": -8.7
     },
     "total": {
      "from": "2026-08-14",
-     "to": "2026-12-23",
-     "stock": -36.2,
-     "index": -14.4,
-     "ar": -21.8
+     "to": "2026-12-24",
+     "stock": -32.7,
+     "index": -15.0,
+     "ar": -17.7
     },
     "ex_adjusted": false,
     "note": "초과수익 = 종목 − 시장지수 단순 차감(업종지수 미수집). 권리락은 이론가 비율 보정",
@@ -7686,11 +7690,6 @@
    "rights_series": [],
    "stock_series": [
     {
-     "d": "2026-11-12",
-     "close": 2180,
-     "price_type": "종가"
-    },
-    {
      "d": "2026-11-13",
      "close": 2290,
      "price_type": "종가"
@@ -7832,8 +7831,13 @@
     },
     {
      "d": "2026-12-23",
-     "close": 3135,
+     "close": 3145,
      "price_type": "종가"
+    },
+    {
+     "d": "2026-12-24",
+     "close": 3135,
+     "price_type": "장중값"
     }
    ],
    "facts": {
@@ -7912,12 +7916,12 @@
    },
    "a_margin": {
     "p": 3135,
-    "p_date": "2026-12-23",
+    "p_date": "2026-12-24",
     "r": null,
     "r_date": null,
-    "atr": 369,
+    "atr": 350,
     "atr_n": 10,
-    "atr_pct": 11.77,
+    "atr_pct": 11.16,
     "confirmed": true,
     "rows": [
      {
@@ -7967,8 +7971,8 @@
      "code": "confirmed",
      "label": "확정"
     },
-    "decision_asof": "2026-12-23",
-    "price_type": "종가",
+    "decision_asof": "2026-12-24",
+    "price_type": "장중값",
     "gap_shift": null,
     "days": [
      {
@@ -8034,17 +8038,17 @@
     },
     "persistence": {
      "from": "2026-04-08",
-     "to": "2026-12-23",
+     "to": "2026-12-24",
      "stock": -73.0,
-     "index": -32.1,
-     "ar": -40.9
+     "index": -32.5,
+     "ar": -40.4
     },
     "total": {
      "from": "2026-04-06",
-     "to": "2026-12-23",
+     "to": "2026-12-24",
      "stock": -70.3,
-     "index": -29.3,
-     "ar": -41.0
+     "index": -29.8,
+     "ar": -40.5
     },
     "ex_adjusted": true,
     "note": "초과수익 = 종목 − 시장지수 단순 차감(업종지수 미수집). 권리락은 이론가 비율 보정",
@@ -21099,11 +21103,6 @@
    ],
    "stock_series": [
     {
-     "d": "2026-11-12",
-     "close": 1866,
-     "price_type": "종가"
-    },
-    {
      "d": "2026-11-13",
      "close": 1898,
      "price_type": "종가"
@@ -21247,6 +21246,11 @@
      "d": "2026-12-23",
      "close": 1953,
      "price_type": "종가"
+    },
+    {
+     "d": "2026-12-24",
+     "close": 1992,
+     "price_type": "장중값"
     }
    ],
    "facts": {
@@ -21674,17 +21678,17 @@
     },
     "persistence": {
      "from": "2026-07-29",
-     "to": "2026-12-23",
-     "stock": -26.0,
-     "index": -7.8,
-     "ar": -18.3
+     "to": "2026-12-24",
+     "stock": -24.5,
+     "index": -7.3,
+     "ar": -17.3
     },
     "total": {
      "from": "2026-07-27",
-     "to": "2026-12-23",
-     "stock": -49.3,
-     "index": -22.7,
-     "ar": -26.6
+     "to": "2026-12-24",
+     "stock": -48.3,
+     "index": -22.3,
+     "ar": -26.0
     },
     "ex_adjusted": true,
     "note": "초과수익 = 종목 − 시장지수 단순 차감(업종지수 미수집). 권리락은 이론가 비율 보정",
@@ -21944,11 +21948,6 @@
    ],
    "stock_series": [
     {
-     "d": "2026-11-12",
-     "close": 89900,
-     "price_type": "종가"
-    },
-    {
      "d": "2026-11-13",
      "close": 90800,
      "price_type": "종가"
@@ -22092,6 +22091,11 @@
      "d": "2026-12-23",
      "close": 95900,
      "price_type": "종가"
+    },
+    {
+     "d": "2026-12-24",
+     "close": 95800,
+     "price_type": "장중값"
     }
    ],
    "facts": {
@@ -22519,17 +22523,17 @@
     },
     "persistence": {
      "from": "2026-07-01",
-     "to": "2026-12-23",
-     "stock": -25.4,
-     "index": -20.3,
-     "ar": -5.1
+     "to": "2026-12-24",
+     "stock": -25.5,
+     "index": -20.9,
+     "ar": -4.6
     },
     "total": {
      "from": "2026-06-29",
-     "to": "2026-12-23",
-     "stock": -35.9,
-     "index": -19.6,
-     "ar": -16.4
+     "to": "2026-12-24",
+     "stock": -36.0,
+     "index": -20.1,
+     "ar": -15.9
     },
     "ex_adjusted": true,
     "note": "초과수익 = 종목 − 시장지수 단순 차감(업종지수 미수집). 권리락은 이론가 비율 보정",
@@ -22836,11 +22840,6 @@
    ],
    "stock_series": [
     {
-     "d": "2026-11-12",
-     "close": 1003,
-     "price_type": "종가"
-    },
-    {
      "d": "2026-11-13",
      "close": 1007,
      "price_type": "종가"
@@ -22984,6 +22983,11 @@
      "d": "2026-12-23",
      "close": 946,
      "price_type": "종가"
+    },
+    {
+     "d": "2026-12-24",
+     "close": 927,
+     "price_type": "장중값"
     }
    ],
    "facts": {
@@ -23410,17 +23414,17 @@
     },
     "persistence": {
      "from": "2026-06-19",
-     "to": "2026-12-23",
-     "stock": -31.5,
-     "index": -23.4,
-     "ar": -8.1
+     "to": "2026-12-24",
+     "stock": -32.9,
+     "index": -23.9,
+     "ar": -8.9
     },
     "total": {
      "from": "2026-06-17",
-     "to": "2026-12-23",
-     "stock": -52.3,
-     "index": -28.2,
-     "ar": -24.0
+     "to": "2026-12-24",
+     "stock": -53.2,
+     "index": -28.8,
+     "ar": -24.5
     },
     "ex_adjusted": true,
     "note": "초과수익 = 종목 − 시장지수 단순 차감(업종지수 미수집). 권리락은 이론가 비율 보정",
@@ -23786,11 +23790,6 @@
    ],
    "stock_series": [
     {
-     "d": "2026-11-12",
-     "close": 29750,
-     "price_type": "종가"
-    },
-    {
      "d": "2026-11-13",
      "close": 29650,
      "price_type": "종가"
@@ -23934,6 +23933,11 @@
      "d": "2026-12-23",
      "close": 29250,
      "price_type": "종가"
+    },
+    {
+     "d": "2026-12-24",
+     "close": 30000,
+     "price_type": "장중값"
     }
    ],
    "facts": {
@@ -24360,17 +24364,17 @@
     },
     "persistence": {
      "from": "2026-05-18",
-     "to": "2026-12-23",
-     "stock": -61.8,
-     "index": -33.4,
-     "ar": -28.5
+     "to": "2026-12-24",
+     "stock": -60.8,
+     "index": -33.8,
+     "ar": -27.0
     },
     "total": {
      "from": "2026-05-14",
-     "to": "2026-12-23",
-     "stock": -75.6,
-     "index": -37.8,
-     "ar": -37.8
+     "to": "2026-12-24",
+     "stock": -75.0,
+     "index": -38.3,
+     "ar": -36.7
     },
     "ex_adjusted": true,
     "note": "초과수익 = 종목 − 시장지수 단순 차감(업종지수 미수집). 권리락은 이론가 비율 보정",
@@ -24658,11 +24662,6 @@
    ],
    "stock_series": [
     {
-     "d": "2026-11-12",
-     "close": 7310,
-     "price_type": "종가"
-    },
-    {
      "d": "2026-11-13",
      "close": 7190,
      "price_type": "종가"
@@ -24806,6 +24805,11 @@
      "d": "2026-12-23",
      "close": 7170,
      "price_type": "종가"
+    },
+    {
+     "d": "2026-12-24",
+     "close": 7170,
+     "price_type": "장중값"
     }
    ],
    "facts": {
@@ -25232,17 +25236,17 @@
     },
     "persistence": {
      "from": "2026-05-14",
-     "to": "2026-12-23",
+     "to": "2026-12-24",
      "stock": -42.7,
-     "index": -37.8,
-     "ar": -4.9
+     "index": -38.3,
+     "ar": -4.4
     },
     "total": {
      "from": "2026-05-12",
-     "to": "2026-12-23",
+     "to": "2026-12-24",
      "stock": -47.5,
-     "index": -37.2,
-     "ar": -10.3
+     "index": -37.7,
+     "ar": -9.8
     },
     "ex_adjusted": true,
     "note": "초과수익 = 종목 − 시장지수 단순 차감(업종지수 미수집). 권리락은 이론가 비율 보정",
@@ -25530,11 +25534,6 @@
    ],
    "stock_series": [
     {
-     "d": "2026-11-12",
-     "close": 2575,
-     "price_type": "종가"
-    },
-    {
      "d": "2026-11-13",
      "close": 2455,
      "price_type": "종가"
@@ -25678,6 +25677,11 @@
      "d": "2026-12-23",
      "close": 2970,
      "price_type": "종가"
+    },
+    {
+     "d": "2026-12-24",
+     "close": 3010,
+     "price_type": "장중값"
     }
    ],
    "facts": {
@@ -26104,17 +26108,17 @@
     },
     "persistence": {
      "from": "2026-05-11",
-     "to": "2026-12-23",
-     "stock": -60.2,
-     "index": -33.2,
-     "ar": -27.0
+     "to": "2026-12-24",
+     "stock": -59.7,
+     "index": -32.9,
+     "ar": -26.8
     },
     "total": {
      "from": "2026-05-07",
-     "to": "2026-12-23",
-     "stock": -48.5,
-     "index": -30.3,
-     "ar": -18.2
+     "to": "2026-12-24",
+     "stock": -47.8,
+     "index": -29.9,
+     "ar": -17.9
     },
     "ex_adjusted": true,
     "note": "초과수익 = 종목 − 시장지수 단순 차감(업종지수 미수집). 권리락은 이론가 비율 보정",
@@ -26421,11 +26425,6 @@
    ],
    "stock_series": [
     {
-     "d": "2026-11-12",
-     "close": 5970,
-     "price_type": "종가"
-    },
-    {
      "d": "2026-11-13",
      "close": 6410,
      "price_type": "종가"
@@ -26569,6 +26568,11 @@
      "d": "2026-12-23",
      "close": 6310,
      "price_type": "종가"
+    },
+    {
+     "d": "2026-12-24",
+     "close": 6420,
+     "price_type": "장중값"
     }
    ],
    "facts": {
@@ -26995,17 +26999,17 @@
     },
     "persistence": {
      "from": "2026-05-04",
-     "to": "2026-12-23",
-     "stock": -27.2,
-     "index": -39.0,
-     "ar": 11.8
+     "to": "2026-12-24",
+     "stock": -25.9,
+     "index": -39.4,
+     "ar": 13.5
     },
     "total": {
      "from": "2026-04-29",
-     "to": "2026-12-23",
-     "stock": -43.3,
-     "index": -39.3,
-     "ar": -4.0
+     "to": "2026-12-24",
+     "stock": -42.4,
+     "index": -39.8,
+     "ar": -2.6
     },
     "ex_adjusted": true,
     "note": "초과수익 = 종목 − 시장지수 단순 차감(업종지수 미수집). 권리락은 이론가 비율 보정",
@@ -27338,11 +27342,6 @@
    ],
    "stock_series": [
     {
-     "d": "2026-11-12",
-     "close": 1247,
-     "price_type": "종가"
-    },
-    {
      "d": "2026-11-13",
      "close": 1250,
      "price_type": "종가"
@@ -27486,6 +27485,11 @@
      "d": "2026-12-23",
      "close": 1245,
      "price_type": "종가"
+    },
+    {
+     "d": "2026-12-24",
+     "close": 1234,
+     "price_type": "장중값"
     }
    ],
    "facts": {
@@ -27912,16 +27916,16 @@
     },
     "persistence": {
      "from": "2026-04-23",
-     "to": "2026-12-23",
-     "stock": -49.6,
-     "index": -36.9,
+     "to": "2026-12-24",
+     "stock": -50.1,
+     "index": -37.4,
      "ar": -12.7
     },
     "total": {
      "from": "2026-04-21",
-     "to": "2026-12-23",
-     "stock": -49.6,
-     "index": -37.2,
+     "to": "2026-12-24",
+     "stock": -50.1,
+     "index": -37.6,
      "ar": -12.4
     },
     "ex_adjusted": true,
@@ -28209,11 +28213,6 @@
    ],
    "stock_series": [
     {
-     "d": "2026-11-12",
-     "close": 17030,
-     "price_type": "종가"
-    },
-    {
      "d": "2026-11-13",
      "close": 17330,
      "price_type": "종가"
@@ -28357,6 +28356,11 @@
      "d": "2026-12-23",
      "close": 24000,
      "price_type": "종가"
+    },
+    {
+     "d": "2026-12-24",
+     "close": 24350,
+     "price_type": "장중값"
     }
    ],
    "facts": {
@@ -28783,17 +28787,17 @@
     },
     "persistence": {
      "from": "2026-04-06",
-     "to": "2026-12-23",
-     "stock": -35.3,
-     "index": -29.3,
-     "ar": -6.0
+     "to": "2026-12-24",
+     "stock": -34.4,
+     "index": -29.8,
+     "ar": -4.5
     },
     "total": {
      "from": "2026-04-02",
-     "to": "2026-12-23",
-     "stock": -48.1,
-     "index": -29.9,
-     "ar": -18.2
+     "to": "2026-12-24",
+     "stock": -47.4,
+     "index": -30.4,
+     "ar": -17.0
     },
     "ex_adjusted": true,
     "note": "초과수익 = 종목 − 시장지수 단순 차감(업종지수 미수집). 권리락은 이론가 비율 보정",
