@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31T12:52:06+09:00",
+ "generated_at": "2027-01-01T02:28:45+09:00",
  "last_rights_date": "2026-11-16",
  "first_rights_date": "2026-07-21",
  "counts": {
-  "cases": 161,
-  "disclosures": 622,
+  "cases": 160,
+  "disclosures": 612,
   "rights_daily": 84,
   "stock_daily": 3141,
-  "excluded_disclosures": 914,
+  "excluded_disclosures": 927,
   "paper_trades": 13,
   "strategy_trades": 4
  },
@@ -1036,8 +1036,8 @@
      "ok": false
     },
     "recheck": "최대주주 전량 청약 확인 시 · 4Q 영업흑자 전환 시",
-    "stage": "1",
-    "stage_name": "① 권리락 전",
+    "stage": "2",
+    "stage_name": "② 권리락 후 · 인수권 상장 전",
     "issue": {
      "d": 0.25,
      "r": 0.5809925412,
@@ -1046,39 +1046,38 @@
      "value": 2482,
      "kind": "1차 추정",
      "i1": 2482,
-     "px": 3309,
-     "text": "1차 추정 2,482원 = 현재가 3,790 × (1−25%) ÷ (1 + 증자비율 58.1%×25%) (공시 3,550원은 예정발행가라 안 씀)",
+     "text": "1차(권리락 직전 종가 3,790 × (1−25%) ÷ (1 + 증자비율 58.1%×25%)) 2,482 — 권리락 후 주가 없음",
      "stage": {
       "code": "planned",
       "label": "예정"
      }
     },
     "breakeven": {
-     "stage": "1",
-     "how": "본주 매수 + 청약",
-     "value": 3309,
-     "text": "권리락 이론가 Px = 3,790 ÷ (1 + 증자비율 58.1%×25%)"
+     "stage": "2",
+     "how": "본주 매수 (상장 대기)",
+     "value": 3790,
+     "text": "현재가 3,790"
     },
     "table": [
      {
       "name": "좋음(상위 25%)",
       "pct": 6.8,
-      "price": 3534
+      "price": 4048
      },
      {
       "name": "보통(중앙값)",
       "pct": -1.7,
-      "price": 3253
+      "price": 3726
      },
      {
       "name": "나쁨(하위 25%)",
       "pct": -9.3,
-      "price": 3001
+      "price": 3438
      },
      {
       "name": "최악",
       "pct": -42.3,
-      "price": 1909
+      "price": 2187
      }
     ],
     "table_note": "기출 234건 실제 분포 — 인수권 마지막 날 인수권 매수+청약 → 신주 상장일 시가 수익률의 75/50/25 퍼센타일·최저 (data/backtest.json)",
@@ -9349,11 +9348,11 @@
    "first_rcept_dt": "20261127",
    "first_rcept_no": "20261127001636",
    "schedule": {
-    "payment_date": "2026-12-30",
-    "listing_date": "2027-01-15",
+    "payment_date": "2027-01-27",
+    "listing_date": "2027-02-16",
     "issue_price": 2500,
     "issue_kind": "예정",
-    "issue_rcept_dt": "20261230"
+    "issue_rcept_dt": "20261231"
    },
    "schedule_warnings": [],
    "history": [
@@ -9603,6 +9602,23 @@
      "schedule": {
       "payment_date": "2026-12-30",
       "listing_date": "2027-01-15",
+      "issue_price": 2500
+     },
+     "warnings": [
+      "record_date 못 찾음",
+      "subs_start 못 찾음",
+      "rights_start 못 찾음",
+      "미검증 파서: 실제 공시 원문으로 정확도 확인 전"
+     ]
+    },
+    {
+     "rcept_no": "20261231000371",
+     "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+     "rcept_dt": "20261231",
+     "kind": "piic",
+     "schedule": {
+      "payment_date": "2027-01-27",
+      "listing_date": "2027-02-16",
       "issue_price": 2500
      },
      "warnings": [
@@ -10047,14 +10063,13 @@
    "first_rcept_dt": "20261124",
    "first_rcept_no": "20261124000172",
    "schedule": {
-    "price_fix_date": "2026-12-29",
     "subs_start": "2026-12-29",
     "subs_end": "2026-12-29",
     "payment_date": "2026-12-31",
     "listing_date": "2027-01-20",
     "issue_price": 797,
-    "issue_kind": "예정",
-    "issue_rcept_dt": "20261224"
+    "issue_kind": "확정",
+    "issue_rcept_dt": "20261231"
    },
    "schedule_warnings": [],
    "history": [
@@ -10173,6 +10188,24 @@
       "rights_start 못 찾음",
       "미검증 파서: 실제 공시 원문으로 정확도 확인 전",
       "정정표와 본문 불일치 — 원문 확인: issue_price 본문 797 / 정정후 5"
+     ]
+    },
+    {
+     "rcept_no": "20261231000599",
+     "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+     "rcept_dt": "20261231",
+     "kind": "piic",
+     "schedule": {
+      "subs_start": "2026-12-29",
+      "subs_end": "2026-12-29",
+      "payment_date": "2026-12-31",
+      "listing_date": "2027-01-20",
+      "issue_price": 797
+     },
+     "warnings": [
+      "record_date 못 찾음",
+      "rights_start 못 찾음",
+      "미검증 파서: 실제 공시 원문으로 정확도 확인 전"
      ]
     }
    ],
@@ -16230,253 +16263,6 @@
     },
     "new_shares": 2000000,
     "dilution_ratio": 0.0676
-   }
-  },
-  {
-   "case_id": 27,
-   "corp_name": "캔버스엔",
-   "stock_code": "210120",
-   "market": "코스닥",
-   "ic_mthn": "제3자배정증자",
-   "is_rights": false,
-   "status": "open",
-   "first_rcept_dt": "20260922",
-   "first_rcept_no": "20260922000418",
-   "schedule": {
-    "subs_start": "2026-09-15",
-    "subs_end": "2026-09-15",
-    "payment_date": "2026-11-10",
-    "listing_date": "2026-12-01",
-    "issue_price": 2126,
-    "issue_kind": "확정",
-    "issue_rcept_dt": "20261014"
-   },
-   "schedule_warnings": [],
-   "history": [
-    {
-     "rcept_no": "20260424000526",
-     "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-     "rcept_dt": "20260424",
-     "kind": "piic",
-     "schedule": {
-      "subs_start": "2026-01-15",
-      "subs_end": "2026-01-15",
-      "payment_date": "2026-05-07",
-      "listing_date": "2026-05-26",
-      "issue_price": 1311
-     },
-     "warnings": [
-      "record_date 못 찾음",
-      "rights_start 못 찾음",
-      "미검증 파서: 실제 공시 원문으로 정확도 확인 전",
-      "정정표와 본문 불일치 — 원문 확인: subs_start 본문 2026-01-15 / 정정후 2026-05-07; subs_end 본문 2026-01-15 / 정정후 2026-05-07"
-     ]
-    },
-    {
-     "rcept_no": "20260507000580",
-     "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-     "rcept_dt": "20260507",
-     "kind": "piic",
-     "schedule": {
-      "subs_start": "2026-01-15",
-      "subs_end": "2026-01-15",
-      "payment_date": "2026-06-30",
-      "listing_date": "2026-07-20",
-      "issue_price": 1311
-     },
-     "warnings": [
-      "record_date 못 찾음",
-      "rights_start 못 찾음",
-      "미검증 파서: 실제 공시 원문으로 정확도 확인 전",
-      "정정표와 본문 불일치 — 원문 확인: subs_start 본문 2026-01-15 / 정정후 2026-06-30; subs_end 본문 2026-01-15 / 정정후 2026-06-30"
-     ]
-    },
-    {
-     "rcept_no": "20260630000616",
-     "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-     "rcept_dt": "20260630",
-     "kind": "piic",
-     "schedule": {
-      "subs_start": "2026-01-15",
-      "subs_end": "2026-01-15",
-      "payment_date": "2026-07-30",
-      "listing_date": "2026-08-20",
-      "issue_price": 1311
-     },
-     "warnings": [
-      "record_date 못 찾음",
-      "rights_start 못 찾음",
-      "미검증 파서: 실제 공시 원문으로 정확도 확인 전",
-      "정정표와 본문 불일치 — 원문 확인: subs_start 본문 2026-01-15 / 정정후 2026-07-30; subs_end 본문 2026-01-15 / 정정후 2026-07-30"
-     ]
-    },
-    {
-     "rcept_no": "20260730000354",
-     "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-     "rcept_dt": "20260730",
-     "kind": "piic",
-     "schedule": {
-      "subs_start": "2026-01-15",
-      "subs_end": "2026-01-15",
-      "payment_date": "2026-08-12",
-      "listing_date": "2026-09-07",
-      "issue_price": 1311
-     },
-     "warnings": [
-      "record_date 못 찾음",
-      "rights_start 못 찾음",
-      "미검증 파서: 실제 공시 원문으로 정확도 확인 전",
-      "정정표와 본문 불일치 — 원문 확인: subs_start 본문 2026-01-15 / 정정후 2026-08-12; subs_end 본문 2026-01-15 / 정정후 2026-08-12"
-     ]
-    },
-    {
-     "rcept_no": "20260804000538",
-     "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-     "rcept_dt": "20260804",
-     "kind": "piic",
-     "schedule": {
-      "subs_start": "2026-06-02",
-      "subs_end": "2026-06-02",
-      "payment_date": "2026-08-12",
-      "listing_date": "2026-09-07",
-      "issue_price": 2858
-     },
-     "warnings": [
-      "record_date 못 찾음",
-      "rights_start 못 찾음",
-      "미검증 파서: 실제 공시 원문으로 정확도 확인 전",
-      "정정표와 본문 불일치 — 원문 확인: subs_start 본문 2026-06-02 / 정정후 2026-08-07; subs_end 본문 2026-06-02 / 정정후 2026-08-07"
-     ]
-    },
-    {
-     "rcept_no": "20260812000589",
-     "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-     "rcept_dt": "20260812",
-     "kind": "piic",
-     "schedule": {
-      "subs_start": "2026-06-02",
-      "subs_end": "2026-06-02",
-      "payment_date": "2026-08-26",
-      "listing_date": "2026-09-21",
-      "issue_price": 2858
-     },
-     "warnings": [
-      "record_date 못 찾음",
-      "rights_start 못 찾음",
-      "미검증 파서: 실제 공시 원문으로 정확도 확인 전",
-      "정정표와 본문 불일치 — 원문 확인: subs_start 본문 2026-06-02 / 정정후 2026-08-26; subs_end 본문 2026-06-02 / 정정후 2026-08-26"
-     ]
-    },
-    {
-     "rcept_no": "20260826000480",
-     "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-     "rcept_dt": "20260826",
-     "kind": "piic",
-     "schedule": {
-      "subs_start": "2026-06-02",
-      "subs_end": "2026-06-02",
-      "payment_date": "2026-09-09",
-      "listing_date": "2026-10-06",
-      "issue_price": 2858
-     },
-     "warnings": [
-      "record_date 못 찾음",
-      "rights_start 못 찾음",
-      "미검증 파서: 실제 공시 원문으로 정확도 확인 전",
-      "정정표와 본문 불일치 — 원문 확인: subs_start 본문 2026-06-02 / 정정후 2026-09-09; subs_end 본문 2026-06-02 / 정정후 2026-09-09"
-     ]
-    },
-    {
-     "rcept_no": "20260909000329",
-     "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-     "rcept_dt": "20260909",
-     "kind": "piic",
-     "schedule": {
-      "subs_start": "2026-06-02",
-      "subs_end": "2026-06-02",
-      "payment_date": "2026-09-30",
-      "listing_date": "2026-10-26",
-      "issue_price": 2858
-     },
-     "warnings": [
-      "record_date 못 찾음",
-      "rights_start 못 찾음",
-      "미검증 파서: 실제 공시 원문으로 정확도 확인 전",
-      "정정표와 본문 불일치 — 원문 확인: subs_start 본문 2026-06-02 / 정정후 2026-09-30; subs_end 본문 2026-06-02 / 정정후 2026-09-30"
-     ]
-    },
-    {
-     "rcept_no": "20260922000418",
-     "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-     "rcept_dt": "20260922",
-     "kind": "piic",
-     "schedule": {
-      "subs_start": "2026-09-15",
-      "subs_end": "2026-09-15",
-      "payment_date": "2026-09-30",
-      "listing_date": "2026-10-26",
-      "issue_price": 2126
-     },
-     "warnings": [
-      "record_date 못 찾음",
-      "rights_start 못 찾음",
-      "미검증 파서: 실제 공시 원문으로 정확도 확인 전",
-      "정정표와 본문 불일치 — 원문 확인: subs_start 본문 2026-09-15 / 정정후 2026-09-22; subs_end 본문 2026-09-15 / 정정후 2026-09-22"
-     ]
-    },
-    {
-     "rcept_no": "20260930000604",
-     "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-     "rcept_dt": "20260930",
-     "kind": "piic",
-     "schedule": {},
-     "warnings": [
-      "원문 조회 실패: DART doc: <?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><result><status>014</status><message>파일이 존재하지 않습니다.</message></result>"
-     ]
-    },
-    {
-     "rcept_no": "20261014000327",
-     "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-     "rcept_dt": "20261014",
-     "kind": "piic",
-     "schedule": {
-      "subs_start": "2026-09-15",
-      "subs_end": "2026-09-15",
-      "payment_date": "2026-11-10",
-      "listing_date": "2026-12-01",
-      "issue_price": 2126
-     },
-     "warnings": [
-      "record_date 못 찾음",
-      "rights_start 못 찾음",
-      "미검증 파서: 실제 공시 원문으로 정확도 확인 전",
-      "정정표와 본문 불일치 — 원문 확인: subs_start 본문 2026-09-15 / 정정후 2026-11-10; subs_end 본문 2026-09-15 / 정정후 2026-11-10"
-     ]
-    },
-    {
-     "rcept_no": "20261110000209",
-     "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
-     "rcept_dt": "20261110",
-     "kind": "piic",
-     "schedule": {},
-     "warnings": [
-      "record_date 못 찾음",
-      "issue_price 못 찾음",
-      "subs_start 못 찾음",
-      "payment_date 못 찾음",
-      "listing_date 못 찾음",
-      "rights_start 못 찾음",
-      "미검증 파서: 실제 공시 원문으로 정확도 확인 전"
-     ]
-    }
-   ],
-   "summary": {
-    "total_amount": 13999999136,
-    "purpose_pct": {
-     "운영": 100.0
-    },
-    "new_shares": 6585136,
-    "dilution_ratio": 0.6792
    }
   },
   {
